@@ -4908,7 +4908,10 @@
    0.32
   ],
   "logged": "2026-12-01 02:22",
-  "result": null
+  "result": {
+   "hg": 1,
+   "ag": 1
+  }
  },
  "sheffield-united-vs-west-ham-20261204": {
   "id": "sheffield-united-vs-west-ham-20261204",
