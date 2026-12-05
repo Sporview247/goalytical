@@ -7327,5 +7327,442 @@
   ],
   "logged": "2026-12-04 07:59",
   "result": null
+ },
+ "aston-villa-vs-leeds-20261226": {
+  "id": "aston-villa-vs-leeds-20261226",
+  "lg": "E0",
+  "home": "Aston Villa",
+  "away": "Leeds",
+  "utc": "2026-12-26T12:30:00Z",
+  "pct": [
+   42,
+   27,
+   31
+  ],
+  "proj": [
+   1.43,
+   1.2
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "everton-vs-sunderland-20261226": {
+  "id": "everton-vs-sunderland-20261226",
+  "lg": "E0",
+  "home": "Everton",
+  "away": "Sunderland",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   45,
+   31,
+   24
+  ],
+  "proj": [
+   1.24,
+   0.84
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "fulham-vs-brighton-20261226": {
+  "id": "fulham-vs-brighton-20261226",
+  "lg": "E0",
+  "home": "Fulham",
+  "away": "Brighton",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   32,
+   28,
+   40
+  ],
+  "proj": [
+   1.14,
+   1.33
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "tottenham-vs-bournemouth-20261226": {
+  "id": "tottenham-vs-bournemouth-20261226",
+  "lg": "E0",
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   35,
+   27,
+   38
+  ],
+  "proj": [
+   1.33,
+   1.4
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "ipswich-vs-brentford-20261226": {
+  "id": "ipswich-vs-brentford-20261226",
+  "lg": "E0",
+  "home": "Ipswich",
+  "away": "Brentford",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   21,
+   22,
+   57
+  ],
+  "proj": [
+   1.2,
+   2.09
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "hull-vs-liverpool-20261226": {
+  "id": "hull-vs-liverpool-20261226",
+  "lg": "E0",
+  "home": "Hull",
+  "away": "Liverpool",
+  "utc": "2026-12-26T17:30:00Z",
+  "pct": [
+   34,
+   27,
+   39
+  ],
+  "proj": [
+   1.25,
+   1.37
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "newcastle-vs-man-city-20261226": {
+  "id": "newcastle-vs-man-city-20261226",
+  "lg": "E0",
+  "home": "Newcastle",
+  "away": "Man City",
+  "utc": "2026-12-26T20:00:00Z",
+  "pct": [
+   28,
+   24,
+   48
+  ],
+  "proj": [
+   1.31,
+   1.8
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "bolton-vs-burnley-20261226": {
+  "id": "bolton-vs-burnley-20261226",
+  "lg": "E1",
+  "home": "Bolton",
+  "away": "Burnley",
+  "utc": "2026-12-26T12:30:00Z",
+  "pct": [
+   35,
+   24,
+   41
+  ],
+  "proj": [
+   1.57,
+   1.72
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "sheffield-united-vs-middlesbrough-20261226": {
+  "id": "sheffield-united-vs-middlesbrough-20261226",
+  "lg": "E1",
+  "home": "Sheffield United",
+  "away": "Middlesbrough",
+  "utc": "2026-12-26T12:30:00Z",
+  "pct": [
+   39,
+   27,
+   34
+  ],
+  "proj": [
+   1.42,
+   1.32
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "portsmouth-vs-watford-20261226": {
+  "id": "portsmouth-vs-watford-20261226",
+  "lg": "E1",
+  "home": "Portsmouth",
+  "away": "Watford",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   48,
+   28,
+   24
+  ],
+  "proj": [
+   1.43,
+   0.91
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "blackburn-vs-birmingham-20261226": {
+  "id": "blackburn-vs-birmingham-20261226",
+  "lg": "E1",
+  "home": "Blackburn",
+  "away": "Birmingham",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   34,
+   30,
+   36
+  ],
+  "proj": [
+   1.14,
+   1.19
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "west-ham-vs-norwich-20261226": {
+  "id": "west-ham-vs-norwich-20261226",
+  "lg": "E1",
+  "home": "West Ham",
+  "away": "Norwich",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   53,
+   21,
+   26
+  ],
+  "proj": [
+   2.2,
+   1.53
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "wolves-vs-swansea-20261226": {
+  "id": "wolves-vs-swansea-20261226",
+  "lg": "E1",
+  "home": "Wolves",
+  "away": "Swansea",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   53,
+   25,
+   22
+  ],
+  "proj": [
+   1.67,
+   0.99
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "qpr-vs-bristol-city-20261226": {
+  "id": "qpr-vs-bristol-city-20261226",
+  "lg": "E1",
+  "home": "QPR",
+  "away": "Bristol City",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   46,
+   27,
+   27
+  ],
+  "proj": [
+   1.5,
+   1.08
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "stoke-vs-wrexham-20261226": {
+  "id": "stoke-vs-wrexham-20261226",
+  "lg": "E1",
+  "home": "Stoke",
+  "away": "Wrexham",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   40,
+   28,
+   32
+  ],
+  "proj": [
+   1.32,
+   1.15
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "cardiff-vs-millwall-20261226": {
+  "id": "cardiff-vs-millwall-20261226",
+  "lg": "E1",
+  "home": "Cardiff",
+  "away": "Millwall",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   34,
+   26,
+   40
+  ],
+  "proj": [
+   1.37,
+   1.51
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "lincoln-vs-west-brom-20261226": {
+  "id": "lincoln-vs-west-brom-20261226",
+  "lg": "E1",
+  "home": "Lincoln",
+  "away": "West Brom",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   24,
+   28,
+   48
+  ],
+  "proj": [
+   0.9,
+   1.4
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "preston-vs-derby-20261226": {
+  "id": "preston-vs-derby-20261226",
+  "lg": "E1",
+  "home": "Preston",
+  "away": "Derby",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   42,
+   28,
+   30
+  ],
+  "proj": [
+   1.38,
+   1.14
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
+ },
+ "charlton-vs-southampton-20261226": {
+  "id": "charlton-vs-southampton-20261226",
+  "lg": "E1",
+  "home": "Charlton",
+  "away": "Southampton",
+  "utc": "2026-12-26T15:00:00Z",
+  "pct": [
+   21,
+   26,
+   53
+  ],
+  "proj": [
+   0.94,
+   1.62
+  ],
+  "base": [
+   0.439,
+   0.264,
+   0.297
+  ],
+  "logged": "2026-12-05 07:56",
+  "result": null
  }
 }
