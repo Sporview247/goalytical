@@ -7764,5 +7764,74 @@
   ],
   "logged": "2026-12-05 07:56",
   "result": null
+ },
+ "coventry-vs-chelsea-20261227": {
+  "id": "coventry-vs-chelsea-20261227",
+  "lg": "E0",
+  "home": "Coventry",
+  "away": "Chelsea",
+  "utc": "2026-12-27T14:00:00Z",
+  "pct": [
+   30,
+   23,
+   47
+  ],
+  "proj": [
+   1.47,
+   1.9
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-06 07:43",
+  "result": null
+ },
+ "man-united-vs-nott-m-forest-20261227": {
+  "id": "man-united-vs-nott-m-forest-20261227",
+  "lg": "E0",
+  "home": "Man United",
+  "away": "Nott'm Forest",
+  "utc": "2026-12-27T16:30:00Z",
+  "pct": [
+   42,
+   26,
+   32
+  ],
+  "proj": [
+   1.55,
+   1.31
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-06 07:43",
+  "result": null
+ },
+ "crystal-palace-vs-arsenal-20261227": {
+  "id": "crystal-palace-vs-arsenal-20261227",
+  "lg": "E0",
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "utc": "2026-12-27T19:00:00Z",
+  "pct": [
+   16,
+   23,
+   61
+  ],
+  "proj": [
+   0.82,
+   1.86
+  ],
+  "base": [
+   0.43,
+   0.254,
+   0.316
+  ],
+  "logged": "2026-12-06 07:43",
+  "result": null
  }
 }
