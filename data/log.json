@@ -8271,5 +8271,166 @@
   ],
   "logged": "2026-12-08 02:11",
   "result": null
+ },
+ "fulham-vs-arsenal-20261230": {
+  "id": "fulham-vs-arsenal-20261230",
+  "lg": "E0",
+  "home": "Fulham",
+  "away": "Arsenal",
+  "utc": "2026-12-30T19:30:00Z",
+  "pct": [
+   20,
+   27,
+   53
+  ],
+  "proj": [
+   0.83,
+   1.51
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-09 11:34",
+  "result": null
+ },
+ "coventry-vs-brentford-20261230": {
+  "id": "coventry-vs-brentford-20261230",
+  "lg": "E0",
+  "home": "Coventry",
+  "away": "Brentford",
+  "utc": "2026-12-30T19:30:00Z",
+  "pct": [
+   25,
+   23,
+   52
+  ],
+  "proj": [
+   1.26,
+   1.92
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-09 11:34",
+  "result": null
+ },
+ "newcastle-vs-nott-m-forest-20261230": {
+  "id": "newcastle-vs-nott-m-forest-20261230",
+  "lg": "E0",
+  "home": "Newcastle",
+  "away": "Nott'm Forest",
+  "utc": "2026-12-30T19:30:00Z",
+  "pct": [
+   45,
+   26,
+   29
+  ],
+  "proj": [
+   1.54,
+   1.19
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-09 11:34",
+  "result": null
+ },
+ "man-united-vs-sunderland-20261230": {
+  "id": "man-united-vs-sunderland-20261230",
+  "lg": "E0",
+  "home": "Man United",
+  "away": "Sunderland",
+  "utc": "2026-12-30T19:30:00Z",
+  "pct": [
+   49,
+   26,
+   25
+  ],
+  "proj": [
+   1.56,
+   1.04
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-09 11:34",
+  "result": null
+ },
+ "crystal-palace-vs-bournemouth-20261230": {
+  "id": "crystal-palace-vs-bournemouth-20261230",
+  "lg": "E0",
+  "home": "Crystal Palace",
+  "away": "Bournemouth",
+  "utc": "2026-12-30T19:30:00Z",
+  "pct": [
+   31,
+   26,
+   43
+  ],
+  "proj": [
+   1.31,
+   1.59
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-09 11:34",
+  "result": null
+ },
+ "aston-villa-vs-liverpool-20261230": {
+  "id": "aston-villa-vs-liverpool-20261230",
+  "lg": "E0",
+  "home": "Aston Villa",
+  "away": "Liverpool",
+  "utc": "2026-12-30T20:15:00Z",
+  "pct": [
+   35,
+   25,
+   40
+  ],
+  "proj": [
+   1.51,
+   1.63
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-09 11:34",
+  "result": null
+ },
+ "ipswich-vs-chelsea-20261230": {
+  "id": "ipswich-vs-chelsea-20261230",
+  "lg": "E0",
+  "home": "Ipswich",
+  "away": "Chelsea",
+  "utc": "2026-12-30T20:15:00Z",
+  "pct": [
+   23,
+   22,
+   55
+  ],
+  "proj": [
+   1.35,
+   2.14
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-09 11:34",
+  "result": null
  }
 }
