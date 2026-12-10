@@ -6202,14 +6202,14 @@
     {
      "team": "Wolves",
      "slug": "wolves",
-     "P": 19,
-     "W": 11,
+     "P": 20,
+     "W": 12,
      "D": 5,
      "L": 3,
-     "GF": 35,
+     "GF": 36,
      "GA": 20,
-     "Pts": 38,
-     "CS": 6,
+     "Pts": 41,
+     "CS": 7,
      "FTS": 2,
      "H": [
       10,
@@ -6220,21 +6220,29 @@
       9
      ],
      "A": [
-      9,
-      4,
+      10,
+      5,
       3,
       2,
-      13,
+      14,
       11
      ],
      "form": [
-      "D",
       "W",
       "W",
       "D",
+      "W",
       "W"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "QPR",
+       "venue": "A",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
+      },
       {
        "date": "2026-12-05",
        "opp": "Southampton",
@@ -6266,202 +6274,26 @@
        "gf": 2,
        "ga": 1,
        "res": "W"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Wrexham",
-       "venue": "A",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
       }
      ],
-     "GD": 15,
-     "ppg": 2.0,
-     "gf_pm": 1.84,
-     "ga_pm": 1.05,
-     "shots_pm": 18.4,
+     "GD": 16,
+     "ppg": 2.05,
+     "gf_pm": 1.8,
+     "ga_pm": 1.0,
+     "shots_pm": 18.1,
      "pos": 1
-    },
-    {
-     "team": "West Brom",
-     "slug": "west-brom",
-     "P": 19,
-     "W": 11,
-     "D": 5,
-     "L": 3,
-     "GF": 31,
-     "GA": 18,
-     "Pts": 38,
-     "CS": 5,
-     "FTS": 2,
-     "H": [
-      9,
-      5,
-      3,
-      1,
-      14,
-      7
-     ],
-     "A": [
-      10,
-      6,
-      2,
-      2,
-      17,
-      11
-     ],
-     "form": [
-      "W",
-      "D",
-      "W",
-      "W",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05",
-       "opp": "Portsmouth",
-       "venue": "A",
-       "gf": 2,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "Bristol City",
-       "venue": "H",
-       "gf": 1,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-25",
-       "opp": "Bolton",
-       "venue": "A",
-       "gf": 3,
-       "ga": 1,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "Swansea",
-       "venue": "A",
-       "gf": 2,
-       "ga": 2,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Millwall",
-       "venue": "H",
-       "gf": 3,
-       "ga": 0,
-       "res": "W"
-      }
-     ],
-     "GD": 13,
-     "ppg": 2.0,
-     "gf_pm": 1.63,
-     "ga_pm": 0.95,
-     "shots_pm": 13.2,
-     "pos": 2
-    },
-    {
-     "team": "Stoke",
-     "slug": "stoke",
-     "P": 19,
-     "W": 12,
-     "D": 2,
-     "L": 5,
-     "GF": 28,
-     "GA": 20,
-     "Pts": 38,
-     "CS": 7,
-     "FTS": 2,
-     "H": [
-      10,
-      7,
-      1,
-      2,
-      16,
-      7
-     ],
-     "A": [
-      9,
-      5,
-      1,
-      3,
-      12,
-      13
-     ],
-     "form": [
-      "W",
-      "W",
-      "W",
-      "L",
-      "W"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05",
-       "opp": "QPR",
-       "venue": "H",
-       "gf": 1,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "West Ham",
-       "venue": "A",
-       "gf": 0,
-       "ga": 1,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-25",
-       "opp": "Millwall",
-       "venue": "H",
-       "gf": 2,
-       "ga": 1,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "Birmingham",
-       "venue": "H",
-       "gf": 1,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Portsmouth",
-       "venue": "A",
-       "gf": 2,
-       "ga": 1,
-       "res": "W"
-      }
-     ],
-     "GD": 8,
-     "ppg": 2.0,
-     "gf_pm": 1.47,
-     "ga_pm": 1.05,
-     "shots_pm": 12.1,
-     "pos": 3
     },
     {
      "team": "Middlesbrough",
      "slug": "middlesbrough",
-     "P": 19,
-     "W": 10,
+     "P": 20,
+     "W": 11,
      "D": 6,
      "L": 3,
-     "GF": 35,
+     "GF": 37,
      "GA": 23,
-     "Pts": 36,
-     "CS": 5,
+     "Pts": 39,
+     "CS": 6,
      "FTS": 3,
      "H": [
       10,
@@ -6472,21 +6304,29 @@
       11
      ],
      "A": [
-      9,
+      10,
+      4,
       3,
       3,
-      3,
-      13,
+      15,
       12
      ],
      "form": [
-      "D",
       "W",
       "W",
       "L",
-      "D"
+      "D",
+      "W"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "West Ham",
+       "venue": "A",
+       "gf": 2,
+       "ga": 0,
+       "res": "W"
+      },
       {
        "date": "2026-12-05",
        "opp": "Derby",
@@ -6518,42 +6358,202 @@
        "gf": 2,
        "ga": 0,
        "res": "W"
+      }
+     ],
+     "GD": 14,
+     "ppg": 1.95,
+     "gf_pm": 1.85,
+     "ga_pm": 1.15,
+     "shots_pm": 18.3,
+     "pos": 2
+    },
+    {
+     "team": "West Brom",
+     "slug": "west-brom",
+     "P": 20,
+     "W": 11,
+     "D": 6,
+     "L": 3,
+     "GF": 32,
+     "GA": 19,
+     "Pts": 39,
+     "CS": 5,
+     "FTS": 2,
+     "H": [
+      10,
+      5,
+      4,
+      1,
+      15,
+      8
+     ],
+     "A": [
+      10,
+      6,
+      2,
+      2,
+      17,
+      11
+     ],
+     "form": [
+      "D",
+      "W",
+      "W",
+      "W",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Cardiff",
+       "venue": "H",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
       },
       {
-       "date": "2026-11-07",
-       "opp": "Watford",
+       "date": "2026-12-05",
+       "opp": "Portsmouth",
        "venue": "A",
-       "gf": 0,
+       "gf": 2,
        "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "Bristol City",
+       "venue": "H",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "Bolton",
+       "venue": "A",
+       "gf": 3,
+       "ga": 1,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "Swansea",
+       "venue": "A",
+       "gf": 2,
+       "ga": 2,
        "res": "D"
       }
      ],
-     "GD": 12,
-     "ppg": 1.89,
-     "gf_pm": 1.84,
-     "ga_pm": 1.21,
-     "shots_pm": 18.5,
+     "GD": 13,
+     "ppg": 1.95,
+     "gf_pm": 1.6,
+     "ga_pm": 0.95,
+     "shots_pm": 13.4,
+     "pos": 3
+    },
+    {
+     "team": "Stoke",
+     "slug": "stoke",
+     "P": 20,
+     "W": 12,
+     "D": 2,
+     "L": 6,
+     "GF": 28,
+     "GA": 22,
+     "Pts": 38,
+     "CS": 7,
+     "FTS": 3,
+     "H": [
+      10,
+      7,
+      1,
+      2,
+      16,
+      7
+     ],
+     "A": [
+      10,
+      5,
+      1,
+      4,
+      12,
+      15
+     ],
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-09",
+       "opp": "Lincoln",
+       "venue": "A",
+       "gf": 0,
+       "ga": 2,
+       "res": "L"
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "QPR",
+       "venue": "H",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "West Ham",
+       "venue": "A",
+       "gf": 0,
+       "ga": 1,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "Millwall",
+       "venue": "H",
+       "gf": 2,
+       "ga": 1,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "Birmingham",
+       "venue": "H",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
+      }
+     ],
+     "GD": 6,
+     "ppg": 1.9,
+     "gf_pm": 1.4,
+     "ga_pm": 1.1,
+     "shots_pm": 12.0,
      "pos": 4
     },
     {
      "team": "Southampton",
      "slug": "southampton",
-     "P": 19,
+     "P": 20,
      "W": 10,
-     "D": 5,
+     "D": 6,
      "L": 4,
-     "GF": 35,
-     "GA": 20,
-     "Pts": 35,
+     "GF": 36,
+     "GA": 21,
+     "Pts": 36,
      "CS": 5,
      "FTS": 2,
      "H": [
-      9,
+      10,
       8,
-      1,
+      2,
       0,
-      24,
-      5
+      25,
+      6
      ],
      "A": [
       10,
@@ -6564,13 +6564,21 @@
       15
      ],
      "form": [
-      "L",
       "W",
       "D",
       "W",
-      "L"
+      "L",
+      "D"
      ],
      "last": [
+      {
+       "date": "2026-12-09",
+       "opp": "Burnley",
+       "venue": "H",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
       {
        "date": "2026-12-05",
        "opp": "Wolves",
@@ -6602,42 +6610,118 @@
        "gf": 2,
        "ga": 0,
        "res": "W"
+      }
+     ],
+     "GD": 15,
+     "ppg": 1.8,
+     "gf_pm": 1.8,
+     "ga_pm": 1.05,
+     "shots_pm": 15.4,
+     "pos": 5
+    },
+    {
+     "team": "Birmingham",
+     "slug": "birmingham",
+     "P": 20,
+     "W": 9,
+     "D": 6,
+     "L": 5,
+     "GF": 36,
+     "GA": 24,
+     "Pts": 33,
+     "CS": 6,
+     "FTS": 3,
+     "H": [
+      10,
+      4,
+      5,
+      1,
+      24,
+      15
+     ],
+     "A": [
+      10,
+      5,
+      1,
+      4,
+      12,
+      9
+     ],
+     "form": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Watford",
+       "venue": "H",
+       "gf": 3,
+       "ga": 3,
+       "res": "D"
       },
       {
-       "date": "2026-11-07",
-       "opp": "Preston",
+       "date": "2026-12-05",
+       "opp": "Charlton",
+       "venue": "A",
+       "gf": 1,
+       "ga": 2,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "Bolton",
+       "venue": "H",
+       "gf": 2,
+       "ga": 4,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "Burnley",
+       "venue": "A",
+       "gf": 2,
+       "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "Stoke",
        "venue": "A",
        "gf": 0,
        "ga": 1,
        "res": "L"
       }
      ],
-     "GD": 15,
-     "ppg": 1.84,
-     "gf_pm": 1.84,
-     "ga_pm": 1.05,
-     "shots_pm": 15.1,
-     "pos": 5
+     "GD": 12,
+     "ppg": 1.65,
+     "gf_pm": 1.8,
+     "ga_pm": 1.2,
+     "shots_pm": 14.3,
+     "pos": 6
     },
     {
      "team": "Swansea",
      "slug": "swansea",
-     "P": 19,
+     "P": 20,
      "W": 10,
      "D": 3,
-     "L": 6,
-     "GF": 32,
-     "GA": 24,
+     "L": 7,
+     "GF": 33,
+     "GA": 26,
      "Pts": 33,
      "CS": 7,
      "FTS": 4,
      "H": [
-      9,
+      10,
       5,
       3,
-      1,
-      16,
-      5
+      2,
+      17,
+      7
      ],
      "A": [
       10,
@@ -6648,13 +6732,21 @@
       19
      ],
      "form": [
-      "L",
       "D",
       "L",
       "W",
-      "W"
+      "W",
+      "L"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Bolton",
+       "venue": "H",
+       "gf": 1,
+       "ga": 2,
+       "res": "L"
+      },
       {
        "date": "2026-12-05",
        "opp": "Bristol City",
@@ -6686,285 +6778,25 @@
        "gf": 2,
        "ga": 2,
        "res": "D"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Birmingham",
-       "venue": "A",
-       "gf": 1,
-       "ga": 2,
-       "res": "L"
       }
      ],
-     "GD": 8,
-     "ppg": 1.74,
-     "gf_pm": 1.68,
-     "ga_pm": 1.26,
-     "shots_pm": 12.7,
-     "pos": 6
-    },
-    {
-     "team": "Birmingham",
-     "slug": "birmingham",
-     "P": 19,
-     "W": 9,
-     "D": 5,
-     "L": 5,
-     "GF": 33,
-     "GA": 21,
-     "Pts": 32,
-     "CS": 6,
-     "FTS": 3,
-     "H": [
-      9,
-      4,
-      4,
-      1,
-      21,
-      12
-     ],
-     "A": [
-      10,
-      5,
-      1,
-      4,
-      12,
-      9
-     ],
-     "form": [
-      "W",
-      "L",
-      "W",
-      "L",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05",
-       "opp": "Charlton",
-       "venue": "A",
-       "gf": 1,
-       "ga": 2,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "Bolton",
-       "venue": "H",
-       "gf": 2,
-       "ga": 4,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-25",
-       "opp": "Burnley",
-       "venue": "A",
-       "gf": 2,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "Stoke",
-       "venue": "A",
-       "gf": 0,
-       "ga": 1,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Swansea",
-       "venue": "H",
-       "gf": 2,
-       "ga": 1,
-       "res": "W"
-      }
-     ],
-     "GD": 12,
-     "ppg": 1.68,
-     "gf_pm": 1.74,
-     "ga_pm": 1.11,
-     "shots_pm": 14.3,
+     "GD": 7,
+     "ppg": 1.65,
+     "gf_pm": 1.65,
+     "ga_pm": 1.3,
+     "shots_pm": 12.8,
      "pos": 7
-    },
-    {
-     "team": "QPR",
-     "slug": "qpr",
-     "P": 19,
-     "W": 7,
-     "D": 8,
-     "L": 4,
-     "GF": 27,
-     "GA": 21,
-     "Pts": 29,
-     "CS": 4,
-     "FTS": 5,
-     "H": [
-      9,
-      4,
-      4,
-      1,
-      17,
-      8
-     ],
-     "A": [
-      10,
-      3,
-      4,
-      3,
-      10,
-      13
-     ],
-     "form": [
-      "W",
-      "W",
-      "D",
-      "D",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05",
-       "opp": "Stoke",
-       "venue": "A",
-       "gf": 0,
-       "ga": 1,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "Sheffield United",
-       "venue": "H",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-24",
-       "opp": "Norwich",
-       "venue": "A",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "Millwall",
-       "venue": "A",
-       "gf": 1,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Lincoln",
-       "venue": "H",
-       "gf": 2,
-       "ga": 1,
-       "res": "W"
-      }
-     ],
-     "GD": 6,
-     "ppg": 1.53,
-     "gf_pm": 1.42,
-     "ga_pm": 1.11,
-     "shots_pm": 15.3,
-     "pos": 8
-    },
-    {
-     "team": "West Ham",
-     "slug": "west-ham",
-     "P": 19,
-     "W": 7,
-     "D": 7,
-     "L": 5,
-     "GF": 40,
-     "GA": 26,
-     "Pts": 28,
-     "CS": 5,
-     "FTS": 1,
-     "H": [
-      9,
-      4,
-      2,
-      3,
-      20,
-      12
-     ],
-     "A": [
-      10,
-      3,
-      5,
-      2,
-      20,
-      14
-     ],
-     "form": [
-      "L",
-      "D",
-      "L",
-      "W",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-04",
-       "opp": "Sheffield United",
-       "venue": "A",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "Stoke",
-       "venue": "H",
-       "gf": 1,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-24",
-       "opp": "Portsmouth",
-       "venue": "A",
-       "gf": 0,
-       "ga": 1,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "Preston",
-       "venue": "H",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Blackburn",
-       "venue": "A",
-       "gf": 1,
-       "ga": 2,
-       "res": "L"
-      }
-     ],
-     "GD": 14,
-     "ppg": 1.47,
-     "gf_pm": 2.11,
-     "ga_pm": 1.37,
-     "shots_pm": 18.1,
-     "pos": 9
     },
     {
      "team": "Sheffield United",
      "slug": "sheffield-united",
-     "P": 19,
+     "P": 20,
      "W": 7,
-     "D": 7,
+     "D": 8,
      "L": 5,
-     "GF": 28,
-     "GA": 22,
-     "Pts": 28,
+     "GF": 30,
+     "GA": 24,
+     "Pts": 29,
      "CS": 6,
      "FTS": 3,
      "H": [
@@ -6976,21 +6808,29 @@
       9
      ],
      "A": [
-      9,
+      10,
       3,
+      4,
       3,
-      3,
-      13,
-      13
+      15,
+      15
      ],
      "form": [
-      "L",
       "W",
+      "D",
       "D",
       "D",
       "D"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Millwall",
+       "venue": "A",
+       "gf": 2,
+       "ga": 2,
+       "res": "D"
+      },
       {
        "date": "2026-12-04",
        "opp": "West Ham",
@@ -7022,293 +6862,117 @@
        "gf": 4,
        "ga": 0,
        "res": "W"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Charlton",
-       "venue": "A",
-       "gf": 1,
-       "ga": 2,
-       "res": "L"
       }
      ],
      "GD": 6,
-     "ppg": 1.47,
-     "gf_pm": 1.47,
-     "ga_pm": 1.16,
-     "shots_pm": 11.5,
-     "pos": 10
+     "ppg": 1.45,
+     "gf_pm": 1.5,
+     "ga_pm": 1.2,
+     "shots_pm": 11.8,
+     "pos": 8
     },
     {
-     "team": "Blackburn",
-     "slug": "blackburn",
-     "P": 19,
-     "W": 8,
-     "D": 4,
-     "L": 7,
+     "team": "QPR",
+     "slug": "qpr",
+     "P": 20,
+     "W": 7,
+     "D": 8,
+     "L": 5,
      "GF": 27,
-     "GA": 28,
-     "Pts": 28,
-     "CS": 5,
-     "FTS": 2,
-     "H": [
-      9,
-      6,
-      0,
-      3,
-      15,
-      10
-     ],
-     "A": [
-      10,
-      2,
-      4,
-      4,
-      12,
-      18
-     ],
-     "form": [
-      "W",
-      "D",
-      "W",
-      "W",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05",
-       "opp": "Bolton",
-       "venue": "A",
-       "gf": 1,
-       "ga": 3,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "Charlton",
-       "venue": "H",
-       "gf": 1,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-25",
-       "opp": "Watford",
-       "venue": "A",
-       "gf": 1,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-22",
-       "opp": "Burnley",
-       "venue": "A",
-       "gf": 2,
-       "ga": 2,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "West Ham",
-       "venue": "H",
-       "gf": 2,
-       "ga": 1,
-       "res": "W"
-      }
-     ],
-     "GD": -1,
-     "ppg": 1.47,
-     "gf_pm": 1.42,
-     "ga_pm": 1.47,
-     "shots_pm": 11.6,
-     "pos": 11
-    },
-    {
-     "team": "Norwich",
-     "slug": "norwich",
-     "P": 19,
-     "W": 8,
-     "D": 3,
-     "L": 8,
-     "GF": 37,
-     "GA": 28,
-     "Pts": 27,
-     "CS": 2,
-     "FTS": 4,
+     "GA": 22,
+     "Pts": 29,
+     "CS": 4,
+     "FTS": 6,
      "H": [
       10,
       4,
-      2,
       4,
+      2,
       17,
-      15
+      9
      ],
      "A": [
-      9,
+      10,
+      3,
       4,
-      1,
-      4,
-      20,
+      3,
+      10,
       13
      ],
      "form": [
       "W",
-      "W",
       "D",
       "D",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05",
-       "opp": "Wrexham",
-       "venue": "H",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "Preston",
-       "venue": "A",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-24",
-       "opp": "QPR",
-       "venue": "H",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "Cardiff",
-       "venue": "H",
-       "gf": 2,
-       "ga": 1,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Bristol City",
-       "venue": "A",
-       "gf": 5,
-       "ga": 0,
-       "res": "W"
-      }
-     ],
-     "GD": 9,
-     "ppg": 1.42,
-     "gf_pm": 1.95,
-     "ga_pm": 1.47,
-     "shots_pm": 15.6,
-     "pos": 12
-    },
-    {
-     "team": "Portsmouth",
-     "slug": "portsmouth",
-     "P": 19,
-     "W": 7,
-     "D": 5,
-     "L": 7,
-     "GF": 22,
-     "GA": 22,
-     "Pts": 26,
-     "CS": 5,
-     "FTS": 6,
-     "H": [
-      10,
-      5,
-      1,
-      4,
-      15,
-      15
-     ],
-     "A": [
-      9,
-      2,
-      4,
-      3,
-      7,
-      7
-     ],
-     "form": [
-      "L",
-      "D",
-      "W",
       "L",
       "L"
      ],
      "last": [
       {
-       "date": "2026-12-05",
-       "opp": "West Brom",
+       "date": "2026-12-08",
+       "opp": "Wolves",
        "venue": "H",
        "gf": 0,
-       "ga": 2,
+       "ga": 1,
        "res": "L"
       },
       {
-       "date": "2026-11-28",
-       "opp": "Wrexham",
+       "date": "2026-12-05",
+       "opp": "Stoke",
        "venue": "A",
        "gf": 0,
        "ga": 1,
        "res": "L"
       },
       {
-       "date": "2026-11-24",
-       "opp": "West Ham",
+       "date": "2026-11-28",
+       "opp": "Sheffield United",
        "venue": "H",
        "gf": 1,
-       "ga": 0,
-       "res": "W"
+       "ga": 1,
+       "res": "D"
       },
       {
-       "date": "2026-11-21",
-       "opp": "Bolton",
+       "date": "2026-11-24",
+       "opp": "Norwich",
        "venue": "A",
        "gf": 1,
        "ga": 1,
        "res": "D"
       },
       {
-       "date": "2026-11-07",
-       "opp": "Stoke",
-       "venue": "H",
+       "date": "2026-11-21",
+       "opp": "Millwall",
+       "venue": "A",
        "gf": 1,
-       "ga": 2,
-       "res": "L"
+       "ga": 0,
+       "res": "W"
       }
      ],
-     "GD": 0,
-     "ppg": 1.37,
-     "gf_pm": 1.16,
-     "ga_pm": 1.16,
-     "shots_pm": 12.4,
-     "pos": 13
+     "GD": 5,
+     "ppg": 1.45,
+     "gf_pm": 1.35,
+     "ga_pm": 1.1,
+     "shots_pm": 15.2,
+     "pos": 9
     },
     {
      "team": "Wrexham",
      "slug": "wrexham",
-     "P": 19,
-     "W": 6,
+     "P": 20,
+     "W": 7,
      "D": 8,
      "L": 5,
-     "GF": 22,
+     "GF": 24,
      "GA": 22,
-     "Pts": 26,
-     "CS": 5,
+     "Pts": 29,
+     "CS": 6,
      "FTS": 4,
      "H": [
-      9,
-      4,
+      10,
+      5,
       3,
       2,
-      14,
+      16,
       9
      ],
      "A": [
@@ -7320,13 +6984,21 @@
       13
      ],
      "form": [
-      "D",
       "W",
       "D",
       "W",
-      "D"
+      "D",
+      "W"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Charlton",
+       "venue": "H",
+       "gf": 2,
+       "ga": 0,
+       "res": "W"
+      },
       {
        "date": "2026-12-05",
        "opp": "Norwich",
@@ -7358,33 +7030,361 @@
        "gf": 1,
        "ga": 0,
        "res": "W"
+      }
+     ],
+     "GD": 2,
+     "ppg": 1.45,
+     "gf_pm": 1.2,
+     "ga_pm": 1.1,
+     "shots_pm": 11.2,
+     "pos": 10
+    },
+    {
+     "team": "Portsmouth",
+     "slug": "portsmouth",
+     "P": 20,
+     "W": 8,
+     "D": 5,
+     "L": 7,
+     "GF": 23,
+     "GA": 22,
+     "Pts": 29,
+     "CS": 6,
+     "FTS": 6,
+     "H": [
+      10,
+      5,
+      1,
+      4,
+      15,
+      15
+     ],
+     "A": [
+      10,
+      3,
+      4,
+      3,
+      8,
+      7
+     ],
+     "form": [
+      "D",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "last": [
+      {
+       "date": "2026-12-09",
+       "opp": "Preston",
+       "venue": "A",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
       },
       {
-       "date": "2026-11-07",
-       "opp": "Wolves",
+       "date": "2026-12-05",
+       "opp": "West Brom",
+       "venue": "H",
+       "gf": 0,
+       "ga": 2,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "Wrexham",
+       "venue": "A",
+       "gf": 0,
+       "ga": 1,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-24",
+       "opp": "West Ham",
+       "venue": "H",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "Bolton",
+       "venue": "A",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      }
+     ],
+     "GD": 1,
+     "ppg": 1.45,
+     "gf_pm": 1.15,
+     "ga_pm": 1.1,
+     "shots_pm": 12.7,
+     "pos": 11
+    },
+    {
+     "team": "Blackburn",
+     "slug": "blackburn",
+     "P": 20,
+     "W": 8,
+     "D": 5,
+     "L": 7,
+     "GF": 29,
+     "GA": 30,
+     "Pts": 29,
+     "CS": 5,
+     "FTS": 2,
+     "H": [
+      10,
+      6,
+      1,
+      3,
+      17,
+      12
+     ],
+     "A": [
+      10,
+      2,
+      4,
+      4,
+      12,
+      18
+     ],
+     "form": [
+      "D",
+      "W",
+      "W",
+      "L",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Norwich",
+       "venue": "H",
+       "gf": 2,
+       "ga": 2,
+       "res": "D"
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "Bolton",
+       "venue": "A",
+       "gf": 1,
+       "ga": 3,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "Charlton",
+       "venue": "H",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "Watford",
+       "venue": "A",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "Burnley",
+       "venue": "A",
+       "gf": 2,
+       "ga": 2,
+       "res": "D"
+      }
+     ],
+     "GD": -1,
+     "ppg": 1.45,
+     "gf_pm": 1.45,
+     "ga_pm": 1.5,
+     "shots_pm": 11.3,
+     "pos": 12
+    },
+    {
+     "team": "West Ham",
+     "slug": "west-ham",
+     "P": 20,
+     "W": 7,
+     "D": 7,
+     "L": 6,
+     "GF": 40,
+     "GA": 28,
+     "Pts": 28,
+     "CS": 5,
+     "FTS": 2,
+     "H": [
+      10,
+      4,
+      2,
+      4,
+      20,
+      14
+     ],
+     "A": [
+      10,
+      3,
+      5,
+      2,
+      20,
+      14
+     ],
+     "form": [
+      "D",
+      "L",
+      "W",
+      "D",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Middlesbrough",
+       "venue": "H",
+       "gf": 0,
+       "ga": 2,
+       "res": "L"
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "Sheffield United",
+       "venue": "A",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "Stoke",
+       "venue": "H",
+       "gf": 1,
+       "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-24",
+       "opp": "Portsmouth",
+       "venue": "A",
+       "gf": 0,
+       "ga": 1,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "Preston",
        "venue": "H",
        "gf": 1,
        "ga": 1,
        "res": "D"
       }
      ],
-     "GD": 0,
-     "ppg": 1.37,
-     "gf_pm": 1.16,
-     "ga_pm": 1.16,
-     "shots_pm": 11.1,
+     "GD": 12,
+     "ppg": 1.4,
+     "gf_pm": 2.0,
+     "ga_pm": 1.4,
+     "shots_pm": 18.1,
+     "pos": 13
+    },
+    {
+     "team": "Norwich",
+     "slug": "norwich",
+     "P": 20,
+     "W": 8,
+     "D": 4,
+     "L": 8,
+     "GF": 39,
+     "GA": 30,
+     "Pts": 28,
+     "CS": 2,
+     "FTS": 4,
+     "H": [
+      10,
+      4,
+      2,
+      4,
+      17,
+      15
+     ],
+     "A": [
+      10,
+      4,
+      2,
+      4,
+      22,
+      15
+     ],
+     "form": [
+      "W",
+      "D",
+      "D",
+      "D",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Blackburn",
+       "venue": "A",
+       "gf": 2,
+       "ga": 2,
+       "res": "D"
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "Wrexham",
+       "venue": "H",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "Preston",
+       "venue": "A",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
+      {
+       "date": "2026-11-24",
+       "opp": "QPR",
+       "venue": "H",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "Cardiff",
+       "venue": "H",
+       "gf": 2,
+       "ga": 1,
+       "res": "W"
+      }
+     ],
+     "GD": 9,
+     "ppg": 1.4,
+     "gf_pm": 1.95,
+     "ga_pm": 1.5,
+     "shots_pm": 15.2,
      "pos": 14
     },
     {
      "team": "Bolton",
      "slug": "bolton",
-     "P": 19,
-     "W": 7,
+     "P": 20,
+     "W": 8,
      "D": 3,
      "L": 9,
-     "GF": 29,
-     "GA": 36,
-     "Pts": 24,
+     "GF": 31,
+     "GA": 37,
+     "Pts": 27,
      "CS": 4,
      "FTS": 4,
      "H": [
@@ -7396,21 +7396,29 @@
       20
      ],
      "A": [
-      9,
-      4,
+      10,
+      5,
       2,
       3,
-      15,
-      16
+      17,
+      17
      ],
      "form": [
-      "L",
       "D",
       "L",
+      "W",
       "W",
       "W"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Swansea",
+       "venue": "A",
+       "gf": 2,
+       "ga": 1,
+       "res": "W"
+      },
       {
        "date": "2026-12-05",
        "opp": "Blackburn",
@@ -7442,35 +7450,27 @@
        "gf": 1,
        "ga": 1,
        "res": "D"
-      },
-      {
-       "date": "2026-11-06",
-       "opp": "Derby",
-       "venue": "A",
-       "gf": 1,
-       "ga": 3,
-       "res": "L"
       }
      ],
-     "GD": -7,
-     "ppg": 1.26,
-     "gf_pm": 1.53,
-     "ga_pm": 1.89,
+     "GD": -6,
+     "ppg": 1.35,
+     "gf_pm": 1.55,
+     "ga_pm": 1.85,
      "shots_pm": 14.6,
      "pos": 15
     },
     {
      "team": "Charlton",
      "slug": "charlton",
-     "P": 19,
+     "P": 20,
      "W": 6,
      "D": 5,
-     "L": 8,
+     "L": 9,
      "GF": 20,
-     "GA": 27,
+     "GA": 29,
      "Pts": 23,
      "CS": 4,
-     "FTS": 7,
+     "FTS": 8,
      "H": [
       10,
       5,
@@ -7480,21 +7480,29 @@
       8
      ],
      "A": [
-      9,
+      10,
       1,
       2,
-      6,
       7,
-      19
+      7,
+      21
      ],
      "form": [
-      "W",
       "L",
       "W",
       "L",
-      "W"
+      "W",
+      "L"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Wrexham",
+       "venue": "A",
+       "gf": 0,
+       "ga": 2,
+       "res": "L"
+      },
       {
        "date": "2026-12-05",
        "opp": "Birmingham",
@@ -7526,42 +7534,34 @@
        "gf": 1,
        "ga": 2,
        "res": "L"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Sheffield United",
-       "venue": "H",
-       "gf": 2,
-       "ga": 1,
-       "res": "W"
       }
      ],
-     "GD": -7,
-     "ppg": 1.21,
-     "gf_pm": 1.05,
-     "ga_pm": 1.42,
-     "shots_pm": 11.1,
+     "GD": -9,
+     "ppg": 1.15,
+     "gf_pm": 1.0,
+     "ga_pm": 1.45,
+     "shots_pm": 10.7,
      "pos": 16
     },
     {
      "team": "Millwall",
      "slug": "millwall",
-     "P": 19,
+     "P": 20,
      "W": 6,
-     "D": 3,
+     "D": 4,
      "L": 10,
-     "GF": 26,
-     "GA": 32,
-     "Pts": 21,
+     "GF": 28,
+     "GA": 34,
+     "Pts": 22,
      "CS": 4,
      "FTS": 6,
      "H": [
-      9,
+      10,
       3,
-      2,
+      3,
       4,
-      15,
-      11
+      17,
+      13
      ],
      "A": [
       10,
@@ -7575,10 +7575,18 @@
       "L",
       "L",
       "L",
-      "L",
-      "W"
+      "W",
+      "D"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Sheffield United",
+       "venue": "H",
+       "gf": 2,
+       "ga": 2,
+       "res": "D"
+      },
       {
        "date": "2026-12-05",
        "opp": "Watford",
@@ -7610,33 +7618,25 @@
        "gf": 0,
        "ga": 1,
        "res": "L"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "West Brom",
-       "venue": "A",
-       "gf": 0,
-       "ga": 3,
-       "res": "L"
       }
      ],
      "GD": -6,
-     "ppg": 1.11,
-     "gf_pm": 1.37,
-     "ga_pm": 1.68,
-     "shots_pm": 13.5,
+     "ppg": 1.1,
+     "gf_pm": 1.4,
+     "ga_pm": 1.7,
+     "shots_pm": 13.2,
      "pos": 17
     },
     {
      "team": "Cardiff",
      "slug": "cardiff",
-     "P": 19,
+     "P": 20,
      "W": 5,
-     "D": 6,
+     "D": 7,
      "L": 8,
-     "GF": 31,
-     "GA": 38,
-     "Pts": 21,
+     "GF": 32,
+     "GA": 39,
+     "Pts": 22,
      "CS": 1,
      "FTS": 5,
      "H": [
@@ -7648,21 +7648,29 @@
       19
      ],
      "A": [
-      9,
+      10,
       0,
-      2,
+      3,
       7,
-      7,
-      19
+      8,
+      20
      ],
      "form": [
+      "L",
+      "L",
+      "L",
       "W",
-      "L",
-      "L",
-      "L",
-      "W"
+      "D"
      ],
      "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "West Brom",
+       "venue": "A",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
       {
        "date": "2026-12-05",
        "opp": "Lincoln",
@@ -7694,209 +7702,33 @@
        "gf": 1,
        "ga": 2,
        "res": "L"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Burnley",
-       "venue": "H",
-       "gf": 5,
-       "ga": 4,
-       "res": "W"
       }
      ],
      "GD": -7,
-     "ppg": 1.11,
-     "gf_pm": 1.63,
-     "ga_pm": 2.0,
+     "ppg": 1.1,
+     "gf_pm": 1.6,
+     "ga_pm": 1.95,
      "shots_pm": 16.3,
      "pos": 18
     },
     {
-     "team": "Bristol City",
-     "slug": "bristol-city",
-     "P": 19,
-     "W": 5,
-     "D": 4,
-     "L": 10,
-     "GF": 19,
-     "GA": 32,
-     "Pts": 19,
-     "CS": 2,
-     "FTS": 8,
-     "H": [
-      10,
-      2,
-      1,
-      7,
-      7,
-      18
-     ],
-     "A": [
-      9,
-      3,
-      3,
-      3,
-      12,
-      14
-     ],
-     "form": [
-      "L",
-      "L",
-      "D",
-      "L",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05",
-       "opp": "Swansea",
-       "venue": "H",
-       "gf": 2,
-       "ga": 4,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "West Brom",
-       "venue": "A",
-       "gf": 0,
-       "ga": 1,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-24",
-       "opp": "Wrexham",
-       "venue": "H",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "Middlesbrough",
-       "venue": "A",
-       "gf": 0,
-       "ga": 2,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Norwich",
-       "venue": "H",
-       "gf": 0,
-       "ga": 5,
-       "res": "L"
-      }
-     ],
-     "GD": -13,
-     "ppg": 1.0,
-     "gf_pm": 1.0,
-     "ga_pm": 1.68,
-     "shots_pm": 12.2,
-     "pos": 19
-    },
-    {
-     "team": "Watford",
-     "slug": "watford",
-     "P": 19,
-     "W": 4,
-     "D": 4,
-     "L": 11,
-     "GF": 14,
-     "GA": 30,
-     "Pts": 16,
-     "CS": 4,
-     "FTS": 9,
-     "H": [
-      10,
-      4,
-      2,
-      4,
-      10,
-      12
-     ],
-     "A": [
-      9,
-      0,
-      2,
-      7,
-      4,
-      18
-     ],
-     "form": [
-      "D",
-      "L",
-      "L",
-      "D",
-      "L"
-     ],
-     "last": [
-      {
-       "date": "2026-12-05",
-       "opp": "Millwall",
-       "venue": "H",
-       "gf": 1,
-       "ga": 2,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "Derby",
-       "venue": "A",
-       "gf": 0,
-       "ga": 0,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-25",
-       "opp": "Blackburn",
-       "venue": "H",
-       "gf": 0,
-       "ga": 1,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "Sheffield United",
-       "venue": "A",
-       "gf": 0,
-       "ga": 4,
-       "res": "L"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Middlesbrough",
-       "venue": "H",
-       "gf": 0,
-       "ga": 0,
-       "res": "D"
-      }
-     ],
-     "GD": -16,
-     "ppg": 0.84,
-     "gf_pm": 0.74,
-     "ga_pm": 1.58,
-     "shots_pm": 11.9,
-     "pos": 20
-    },
-    {
      "team": "Lincoln",
      "slug": "lincoln",
-     "P": 19,
-     "W": 4,
+     "P": 20,
+     "W": 5,
      "D": 4,
      "L": 11,
-     "GF": 17,
+     "GF": 19,
      "GA": 34,
-     "Pts": 16,
-     "CS": 5,
+     "Pts": 19,
+     "CS": 6,
      "FTS": 7,
      "H": [
-      9,
-      1,
+      10,
+      2,
       3,
       5,
-      8,
+      10,
       17
      ],
      "A": [
@@ -7910,11 +7742,19 @@
      "form": [
       "L",
       "L",
-      "L",
       "D",
-      "L"
+      "L",
+      "W"
      ],
      "last": [
+      {
+       "date": "2026-12-09",
+       "opp": "Stoke",
+       "venue": "H",
+       "gf": 2,
+       "ga": 0,
+       "res": "W"
+      },
       {
        "date": "2026-12-05",
        "opp": "Cardiff",
@@ -7946,33 +7786,193 @@
        "gf": 0,
        "ga": 1,
        "res": "L"
+      }
+     ],
+     "GD": -15,
+     "ppg": 0.95,
+     "gf_pm": 0.95,
+     "ga_pm": 1.7,
+     "shots_pm": 12.4,
+     "pos": 19
+    },
+    {
+     "team": "Bristol City",
+     "slug": "bristol-city",
+     "P": 20,
+     "W": 5,
+     "D": 4,
+     "L": 11,
+     "GF": 19,
+     "GA": 35,
+     "Pts": 19,
+     "CS": 2,
+     "FTS": 9,
+     "H": [
+      10,
+      2,
+      1,
+      7,
+      7,
+      18
+     ],
+     "A": [
+      10,
+      3,
+      3,
+      4,
+      12,
+      17
+     ],
+     "form": [
+      "L",
+      "D",
+      "L",
+      "L",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-09",
+       "opp": "Derby",
+       "venue": "A",
+       "gf": 0,
+       "ga": 3,
+       "res": "L"
       },
       {
-       "date": "2026-11-07",
-       "opp": "QPR",
+       "date": "2026-12-05",
+       "opp": "Swansea",
+       "venue": "H",
+       "gf": 2,
+       "ga": 4,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "West Brom",
        "venue": "A",
+       "gf": 0,
+       "ga": 1,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-24",
+       "opp": "Wrexham",
+       "venue": "H",
        "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "Middlesbrough",
+       "venue": "A",
+       "gf": 0,
        "ga": 2,
        "res": "L"
       }
      ],
-     "GD": -17,
-     "ppg": 0.84,
-     "gf_pm": 0.89,
-     "ga_pm": 1.79,
+     "GD": -16,
+     "ppg": 0.95,
+     "gf_pm": 0.95,
+     "ga_pm": 1.75,
      "shots_pm": 12.3,
+     "pos": 20
+    },
+    {
+     "team": "Watford",
+     "slug": "watford",
+     "P": 20,
+     "W": 4,
+     "D": 5,
+     "L": 11,
+     "GF": 17,
+     "GA": 33,
+     "Pts": 17,
+     "CS": 4,
+     "FTS": 9,
+     "H": [
+      10,
+      4,
+      2,
+      4,
+      10,
+      12
+     ],
+     "A": [
+      10,
+      0,
+      3,
+      7,
+      7,
+      21
+     ],
+     "form": [
+      "L",
+      "L",
+      "D",
+      "L",
+      "D"
+     ],
+     "last": [
+      {
+       "date": "2026-12-08",
+       "opp": "Birmingham",
+       "venue": "A",
+       "gf": 3,
+       "ga": 3,
+       "res": "D"
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "Millwall",
+       "venue": "H",
+       "gf": 1,
+       "ga": 2,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "Derby",
+       "venue": "A",
+       "gf": 0,
+       "ga": 0,
+       "res": "D"
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "Blackburn",
+       "venue": "H",
+       "gf": 0,
+       "ga": 1,
+       "res": "L"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "Sheffield United",
+       "venue": "A",
+       "gf": 0,
+       "ga": 4,
+       "res": "L"
+      }
+     ],
+     "GD": -16,
+     "ppg": 0.85,
+     "gf_pm": 0.85,
+     "ga_pm": 1.65,
+     "shots_pm": 12.2,
      "pos": 21
     },
     {
      "team": "Burnley",
      "slug": "burnley",
-     "P": 19,
+     "P": 20,
      "W": 2,
-     "D": 9,
+     "D": 10,
      "L": 8,
-     "GF": 26,
-     "GA": 36,
-     "Pts": 15,
+     "GF": 27,
+     "GA": 37,
+     "Pts": 16,
      "CS": 3,
      "FTS": 2,
      "H": [
@@ -7984,21 +7984,29 @@
       15
      ],
      "A": [
-      9,
+      10,
       2,
-      2,
+      3,
       5,
-      15,
-      21
+      16,
+      22
      ],
      "form": [
-      "L",
       "D",
       "L",
       "W",
+      "D",
       "D"
      ],
      "last": [
+      {
+       "date": "2026-12-09",
+       "opp": "Southampton",
+       "venue": "A",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
       {
        "date": "2026-12-06",
        "opp": "Preston",
@@ -8030,125 +8038,33 @@
        "gf": 2,
        "ga": 2,
        "res": "D"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Cardiff",
-       "venue": "A",
-       "gf": 4,
-       "ga": 5,
-       "res": "L"
       }
      ],
      "GD": -10,
-     "ppg": 0.79,
-     "gf_pm": 1.37,
-     "ga_pm": 1.89,
-     "shots_pm": 13.6,
+     "ppg": 0.8,
+     "gf_pm": 1.35,
+     "ga_pm": 1.85,
+     "shots_pm": 13.7,
      "pos": 22
-    },
-    {
-     "team": "Preston",
-     "slug": "preston",
-     "P": 19,
-     "W": 3,
-     "D": 5,
-     "L": 11,
-     "GF": 20,
-     "GA": 33,
-     "Pts": 14,
-     "CS": 2,
-     "FTS": 5,
-     "H": [
-      9,
-      2,
-      2,
-      5,
-      9,
-      14
-     ],
-     "A": [
-      10,
-      1,
-      3,
-      6,
-      11,
-      19
-     ],
-     "form": [
-      "W",
-      "D",
-      "W",
-      "D",
-      "D"
-     ],
-     "last": [
-      {
-       "date": "2026-12-06",
-       "opp": "Burnley",
-       "venue": "A",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-28",
-       "opp": "Norwich",
-       "venue": "H",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-24",
-       "opp": "Cardiff",
-       "venue": "A",
-       "gf": 4,
-       "ga": 0,
-       "res": "W"
-      },
-      {
-       "date": "2026-11-21",
-       "opp": "West Ham",
-       "venue": "A",
-       "gf": 1,
-       "ga": 1,
-       "res": "D"
-      },
-      {
-       "date": "2026-11-07",
-       "opp": "Southampton",
-       "venue": "H",
-       "gf": 1,
-       "ga": 0,
-       "res": "W"
-      }
-     ],
-     "GD": -13,
-     "ppg": 0.74,
-     "gf_pm": 1.05,
-     "ga_pm": 1.74,
-     "shots_pm": 11.5,
-     "pos": 23
     },
     {
      "team": "Derby",
      "slug": "derby",
-     "P": 19,
-     "W": 2,
+     "P": 20,
+     "W": 3,
      "D": 6,
      "L": 11,
-     "GF": 15,
+     "GF": 18,
      "GA": 36,
-     "Pts": 12,
-     "CS": 2,
+     "Pts": 15,
+     "CS": 3,
      "FTS": 8,
      "H": [
-      9,
-      1,
+      10,
+      2,
       3,
       5,
-      7,
+      10,
       15
      ],
      "A": [
@@ -8160,13 +8076,21 @@
       21
      ],
      "form": [
-      "W",
       "L",
       "L",
       "D",
-      "D"
+      "D",
+      "W"
      ],
      "last": [
+      {
+       "date": "2026-12-09",
+       "opp": "Bristol City",
+       "venue": "H",
+       "gf": 3,
+       "ga": 0,
+       "res": "W"
+      },
       {
        "date": "2026-12-05",
        "opp": "Middlesbrough",
@@ -8198,441 +8122,101 @@
        "gf": 0,
        "ga": 2,
        "res": "L"
-      },
-      {
-       "date": "2026-11-06",
-       "opp": "Bolton",
-       "venue": "H",
-       "gf": 3,
-       "ga": 1,
-       "res": "W"
       }
      ],
-     "GD": -21,
-     "ppg": 0.63,
-     "gf_pm": 0.79,
-     "ga_pm": 1.89,
-     "shots_pm": 11.3,
+     "GD": -18,
+     "ppg": 0.75,
+     "gf_pm": 0.9,
+     "ga_pm": 1.8,
+     "shots_pm": 11.4,
+     "pos": 23
+    },
+    {
+     "team": "Preston",
+     "slug": "preston",
+     "P": 20,
+     "W": 3,
+     "D": 5,
+     "L": 12,
+     "GF": 20,
+     "GA": 34,
+     "Pts": 14,
+     "CS": 2,
+     "FTS": 6,
+     "H": [
+      10,
+      2,
+      2,
+      6,
+      9,
+      15
+     ],
+     "A": [
+      10,
+      1,
+      3,
+      6,
+      11,
+      19
+     ],
+     "form": [
+      "D",
+      "W",
+      "D",
+      "D",
+      "L"
+     ],
+     "last": [
+      {
+       "date": "2026-12-09",
+       "opp": "Portsmouth",
+       "venue": "H",
+       "gf": 0,
+       "ga": 1,
+       "res": "L"
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "Burnley",
+       "venue": "A",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "Norwich",
+       "venue": "H",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      },
+      {
+       "date": "2026-11-24",
+       "opp": "Cardiff",
+       "venue": "A",
+       "gf": 4,
+       "ga": 0,
+       "res": "W"
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "West Ham",
+       "venue": "A",
+       "gf": 1,
+       "ga": 1,
+       "res": "D"
+      }
+     ],
+     "GD": -14,
+     "ppg": 0.7,
+     "gf_pm": 1.0,
+     "ga_pm": 1.7,
+     "shots_pm": 11.2,
      "pos": 24
     }
    ],
    "fixtures": [
-    {
-     "id": "preston-vs-portsmouth-20261209",
-     "utc": "2026-12-09T19:45:00Z",
-     "matchday": 20,
-     "home": "Preston",
-     "away": "Portsmouth",
-     "home_slug": "preston",
-     "away_slug": "portsmouth",
-     "pct": [
-      39,
-      29,
-      32
-     ],
-     "proj": [
-      1.28,
-      1.12
-     ],
-     "top": [
-      [
-       1,
-       1,
-       13.7
-      ],
-      [
-       1,
-       0,
-       10.9
-      ],
-      [
-       0,
-       0,
-       9.7
-      ],
-      [
-       0,
-       1,
-       9.5
-      ],
-      [
-       2,
-       1,
-       8.3
-      ]
-     ],
-     "grid": [
-      [
-       9.7,
-       9.5,
-       5.7,
-       2.1,
-       0.6
-      ],
-      [
-       10.9,
-       13.7,
-       7.3,
-       2.7,
-       0.8
-      ],
-      [
-       7.4,
-       8.3,
-       4.7,
-       1.7,
-       0.5
-      ],
-      [
-       3.2,
-       3.6,
-       2.0,
-       0.7,
-       0.2
-      ],
-      [
-       1.0,
-       1.1,
-       0.6,
-       0.2,
-       0.1
-      ]
-     ],
-     "new": [],
-     "h2h": [
-      {
-       "date": "2026-02-07",
-       "home": "Preston",
-       "away": "Portsmouth",
-       "hg": 1,
-       "ag": 0
-      },
-      {
-       "date": "2025-08-30",
-       "home": "Portsmouth",
-       "away": "Preston",
-       "hg": 1,
-       "ag": 0
-      },
-      {
-       "date": "2025-03-15",
-       "home": "Preston",
-       "away": "Portsmouth",
-       "hg": 2,
-       "ag": 1
-      },
-      {
-       "date": "2024-11-09",
-       "home": "Portsmouth",
-       "away": "Preston",
-       "hg": 3,
-       "ag": 1
-      }
-     ],
-     "games": [
-      138,
-      111
-     ],
-     "limited": []
-    },
-    {
-     "id": "lincoln-vs-stoke-20261209",
-     "utc": "2026-12-09T19:45:00Z",
-     "matchday": 20,
-     "home": "Lincoln",
-     "away": "Stoke",
-     "home_slug": "lincoln",
-     "away_slug": "stoke",
-     "pct": [
-      28,
-      29,
-      43
-     ],
-     "proj": [
-      1.01,
-      1.33
-     ],
-     "top": [
-      [
-       1,
-       1,
-       13.6
-      ],
-      [
-       0,
-       1,
-       12.1
-      ],
-      [
-       0,
-       0,
-       10.2
-      ],
-      [
-       1,
-       0,
-       9.1
-      ],
-      [
-       1,
-       2,
-       8.6
-      ]
-     ],
-     "grid": [
-      [
-       10.2,
-       12.1,
-       8.5,
-       3.8,
-       1.3
-      ],
-      [
-       9.1,
-       13.6,
-       8.6,
-       3.8,
-       1.3
-      ],
-      [
-       4.9,
-       6.6,
-       4.4,
-       1.9,
-       0.6
-      ],
-      [
-       1.7,
-       2.2,
-       1.5,
-       0.7,
-       0.2
-      ],
-      [
-       0.4,
-       0.6,
-       0.4,
-       0.2,
-       0.1
-      ]
-     ],
-     "new": [],
-     "h2h": [],
-     "games": [
-      19,
-      138
-     ],
-     "limited": [
-      "Lincoln"
-     ]
-    },
-    {
-     "id": "derby-vs-bristol-city-20261209",
-     "utc": "2026-12-09T19:45:00Z",
-     "matchday": 20,
-     "home": "Derby",
-     "away": "Bristol City",
-     "home_slug": "derby",
-     "away_slug": "bristol-city",
-     "pct": [
-      41,
-      28,
-      31
-     ],
-     "proj": [
-      1.37,
-      1.14
-     ],
-     "top": [
-      [
-       1,
-       1,
-       13.3
-      ],
-      [
-       1,
-       0,
-       10.5
-      ],
-      [
-       0,
-       0,
-       8.8
-      ],
-      [
-       2,
-       1,
-       8.7
-      ],
-      [
-       0,
-       1,
-       8.7
-      ]
-     ],
-     "grid": [
-      [
-       8.8,
-       8.7,
-       5.3,
-       2.0,
-       0.6
-      ],
-      [
-       10.5,
-       13.3,
-       7.2,
-       2.7,
-       0.8
-      ],
-      [
-       7.6,
-       8.7,
-       4.9,
-       1.9,
-       0.5
-      ],
-      [
-       3.5,
-       4.0,
-       2.3,
-       0.9,
-       0.2
-      ],
-      [
-       1.2,
-       1.4,
-       0.8,
-       0.3,
-       0.1
-      ]
-     ],
-     "new": [],
-     "h2h": [
-      {
-       "date": "2026-01-30",
-       "home": "Bristol City",
-       "away": "Derby",
-       "hg": 0,
-       "ag": 5
-      },
-      {
-       "date": "2025-08-22",
-       "home": "Derby",
-       "away": "Bristol City",
-       "hg": 1,
-       "ag": 1
-      },
-      {
-       "date": "2025-01-04",
-       "home": "Bristol City",
-       "away": "Derby",
-       "hg": 1,
-       "ag": 0
-      },
-      {
-       "date": "2024-08-31",
-       "home": "Derby",
-       "away": "Bristol City",
-       "hg": 3,
-       "ag": 0
-      }
-     ],
-     "games": [
-      111,
-      139
-     ],
-     "limited": []
-    },
-    {
-     "id": "southampton-vs-burnley-20261209",
-     "utc": "2026-12-09T20:00:00Z",
-     "matchday": 20,
-     "home": "Southampton",
-     "away": "Burnley",
-     "home_slug": "southampton",
-     "away_slug": "burnley",
-     "pct": [
-      58,
-      22,
-      20
-     ],
-     "proj": [
-      1.99,
-      1.09
-     ],
-     "top": [
-      [
-       1,
-       1,
-       10.5
-      ],
-      [
-       2,
-       1,
-       9.9
-      ],
-      [
-       2,
-       0,
-       9.1
-      ],
-      [
-       1,
-       0,
-       8.6
-      ],
-      [
-       3,
-       1,
-       6.6
-      ]
-     ],
-     "grid": [
-      [
-       5.1,
-       4.5,
-       2.7,
-       1.0,
-       0.3
-      ],
-      [
-       8.6,
-       10.5,
-       5.5,
-       2.0,
-       0.5
-      ],
-      [
-       9.1,
-       9.9,
-       5.4,
-       2.0,
-       0.5
-      ],
-      [
-       6.0,
-       6.6,
-       3.6,
-       1.3,
-       0.4
-      ],
-      [
-       3.0,
-       3.3,
-       1.8,
-       0.7,
-       0.2
-      ]
-     ],
-     "new": [],
-     "h2h": [],
-     "games": [
-      92,
-      65
-     ],
-     "limited": []
-    },
     {
      "id": "bolton-vs-wrexham-20261211",
      "utc": "2026-12-11T20:00:00Z",
@@ -8642,73 +8226,73 @@
      "home_slug": "bolton",
      "away_slug": "wrexham",
      "pct": [
-      38,
+      39,
       24,
-      38
+      37
      ],
      "proj": [
-      1.63,
-      1.63
+      1.64,
+      1.6
      ],
      "top": [
       [
        1,
        1,
-       10.7
-      ],
-      [
-       1,
-       2,
-       8.3
+       10.8
       ],
       [
        2,
        1,
-       8.3
+       8.4
+      ],
+      [
+       1,
+       2,
+       8.2
       ],
       [
        2,
        2,
-       6.8
+       6.7
       ],
       [
+       1,
        0,
-       1,
-       5.8
+       5.9
       ]
      ],
      "grid": [
       [
-       4.3,
-       5.8,
-       5.1,
-       2.8,
+       4.4,
+       5.7,
+       5.0,
+       2.7,
        1.1
       ],
       [
-       5.7,
-       10.7,
-       8.3,
-       4.5,
+       5.9,
+       10.8,
+       8.2,
+       4.4,
        1.8
       ],
       [
-       5.1,
-       8.3,
-       6.8,
-       3.7,
-       1.5
+       5.3,
+       8.4,
+       6.7,
+       3.6,
+       1.4
       ],
       [
-       2.8,
-       4.5,
+       2.9,
+       4.6,
        3.7,
        2.0,
        0.8
       ],
       [
-       1.1,
-       1.8,
+       1.2,
+       1.9,
        1.5,
        0.8,
        0.3
@@ -8717,12 +8301,10 @@
      "new": [],
      "h2h": [],
      "games": [
-      19,
-      65
+      20,
+      66
      ],
-     "limited": [
-      "Bolton"
-     ]
+     "limited": []
     },
     {
      "id": "preston-vs-middlesbrough-20261212",
@@ -8733,12 +8315,12 @@
      "home_slug": "preston",
      "away_slug": "middlesbrough",
      "pct": [
+      26,
       27,
-      27,
-      46
+      47
      ],
      "proj": [
-      1.12,
+      1.07,
       1.52
      ],
      "top": [
@@ -8750,58 +8332,58 @@
       [
        0,
        1,
-       10.2
+       10.8
       ],
       [
        1,
        2,
-       9.2
+       9.3
       ],
       [
        0,
        2,
-       8.2
+       8.7
       ],
       [
        0,
        0,
-       7.8
+       8.1
       ]
      ],
      "grid": [
       [
-       7.8,
-       10.2,
-       8.2,
-       4.2,
-       1.6
+       8.1,
+       10.8,
+       8.7,
+       4.4,
+       1.7
       ],
       [
        7.4,
        12.8,
-       9.2,
+       9.3,
        4.7,
        1.8
       ],
       [
-       4.5,
-       6.8,
-       5.2,
-       2.6,
+       4.3,
+       6.5,
+       5.0,
+       2.5,
        1.0
       ],
       [
-       1.7,
-       2.5,
-       1.9,
-       1.0,
-       0.4
+       1.5,
+       2.3,
+       1.8,
+       0.9,
+       0.3
       ],
       [
+       0.4,
+       0.6,
        0.5,
-       0.7,
-       0.5,
-       0.3,
+       0.2,
        0.1
       ]
      ],
@@ -8844,8 +8426,8 @@
       }
      ],
      "games": [
-      138,
-      138
+      139,
+      139
      ],
      "limited": []
     },
@@ -8858,13 +8440,13 @@
      "home_slug": "qpr",
      "away_slug": "watford",
      "pct": [
-      52,
+      51,
       26,
-      22
+      23
      ],
      "proj": [
       1.58,
-      0.94
+      0.96
      ],
      "top": [
       [
@@ -8875,57 +8457,57 @@
       [
        1,
        0,
-       12.1
+       11.8
       ],
       [
        2,
        0,
-       10.1
+       9.8
       ],
       [
        2,
        1,
-       9.4
+       9.5
       ],
       [
        0,
        0,
-       8.6
+       8.4
       ]
      ],
      "grid": [
       [
-       8.6,
+       8.4,
        6.9,
-       3.5,
-       1.1,
+       3.6,
+       1.2,
        0.3
       ],
       [
-       12.1,
+       11.8,
        12.5,
-       5.6,
-       1.7,
+       5.8,
+       1.9,
        0.4
       ],
       [
-       10.1,
-       9.4,
-       4.4,
-       1.4,
-       0.3
+       9.8,
+       9.5,
+       4.6,
+       1.5,
+       0.4
       ],
       [
-       5.3,
+       5.2,
        5.0,
-       2.3,
-       0.7,
+       2.4,
+       0.8,
        0.2
       ],
       [
        2.1,
        2.0,
-       0.9,
+       1.0,
        0.3,
        0.1
       ]
@@ -8969,8 +8551,8 @@
       }
      ],
      "games": [
-      138,
-      138
+      139,
+      139
      ],
      "limited": []
     },
@@ -8983,12 +8565,12 @@
      "home_slug": "stoke",
      "away_slug": "west-brom",
      "pct": [
-      36,
+      35,
       31,
-      33
+      34
      ],
      "proj": [
-      1.11,
+      1.08,
       1.06
      ],
      "top": [
@@ -9000,7 +8582,7 @@
       [
        0,
        0,
-       12.1
+       12.4
       ],
       [
        1,
@@ -9010,46 +8592,46 @@
       [
        0,
        1,
-       11.5
+       11.7
       ],
       [
        2,
        1,
-       7.4
+       7.3
       ]
      ],
      "grid": [
       [
-       12.1,
-       11.5,
-       6.4,
+       12.4,
+       11.7,
+       6.6,
        2.3,
        0.6
       ],
       [
        12.0,
        14.1,
-       7.1,
+       7.2,
        2.5,
        0.7
       ],
       [
-       7.0,
-       7.4,
+       6.9,
+       7.3,
        3.9,
        1.4,
        0.4
       ],
       [
+       2.5,
        2.6,
-       2.7,
-       1.5,
+       1.4,
        0.5,
        0.1
       ],
       [
        0.7,
-       0.8,
+       0.7,
        0.4,
        0.1,
        0.0
@@ -9094,8 +8676,8 @@
       }
      ],
      "games": [
-      138,
-      138
+      139,
+      139
      ],
      "limited": []
     },
@@ -9108,12 +8690,12 @@
      "home_slug": "charlton",
      "away_slug": "swansea",
      "pct": [
-      33,
-      29,
+      32,
+      30,
       38
      ],
      "proj": [
-      1.11,
+      1.1,
       1.22
      ],
      "top": [
@@ -9125,56 +8707,56 @@
       [
        0,
        1,
-       11.1
+       11.3
       ],
       [
        0,
        0,
-       10.3
+       10.5
       ],
       [
        1,
        0,
-       10.1
+       10.2
       ],
       [
        1,
        2,
-       8.1
+       8.0
       ]
      ],
      "grid": [
       [
-       10.3,
-       11.1,
-       7.2,
-       2.9,
+       10.5,
+       11.3,
+       7.3,
+       3.0,
        0.9
       ],
       [
-       10.1,
+       10.2,
        13.8,
-       8.1,
+       8.0,
        3.3,
        1.0
       ],
       [
        6.0,
        7.3,
-       4.5,
+       4.4,
        1.8,
-       0.6
+       0.5
       ],
       [
        2.2,
        2.7,
-       1.7,
+       1.6,
        0.7,
        0.2
       ],
       [
        0.6,
-       0.8,
+       0.7,
        0.5,
        0.2,
        0.1
@@ -9198,8 +8780,8 @@
       }
      ],
      "games": [
-      65,
-      138
+      66,
+      139
      ],
      "limited": []
     },
@@ -9212,13 +8794,13 @@
      "home_slug": "west-ham",
      "away_slug": "bristol-city",
      "pct": [
-      62,
+      61,
       21,
-      17
+      18
      ],
      "proj": [
-      2.23,
-      1.1
+      2.17,
+      1.11
      ],
      "top": [
       [
@@ -9229,7 +8811,7 @@
       [
        1,
        1,
-       9.2
+       9.5
       ],
       [
        2,
@@ -9239,26 +8821,26 @@
       [
        1,
        0,
-       7.5
+       7.7
       ],
       [
        3,
        1,
-       7.3
+       7.1
       ]
      ],
      "grid": [
       [
-       4.0,
-       3.5,
-       2.2,
+       4.2,
+       3.7,
+       2.3,
        0.8,
        0.2
       ],
       [
-       7.5,
-       9.2,
-       4.9,
+       7.7,
+       9.5,
+       5.0,
        1.8,
        0.5
       ],
@@ -9267,19 +8849,19 @@
        9.8,
        5.4,
        2.0,
-       0.5
+       0.6
       ],
       [
-       6.6,
-       7.3,
-       4.0,
+       6.4,
+       7.1,
+       3.9,
        1.5,
        0.4
       ],
       [
-       3.7,
-       4.0,
-       2.2,
+       3.5,
+       3.9,
+       2.1,
        0.8,
        0.2
       ]
@@ -9287,12 +8869,10 @@
      "new": [],
      "h2h": [],
      "games": [
-      19,
+      20,
       139
      ],
-     "limited": [
-      "West Ham"
-     ]
+     "limited": []
     },
     {
      "id": "blackburn-vs-derby-20261212",
@@ -9303,13 +8883,13 @@
      "home_slug": "blackburn",
      "away_slug": "derby",
      "pct": [
-      44,
+      43,
       29,
-      27
+      28
      ],
      "proj": [
       1.35,
-      1.0
+      1.04
      ],
      "top": [
       [
@@ -9320,12 +8900,12 @@
       [
        1,
        0,
-       12.2
+       11.8
       ],
       [
        0,
        0,
-       10.1
+       9.8
       ],
       [
        0,
@@ -9340,28 +8920,28 @@
      ],
      "grid": [
       [
-       10.1,
+       9.8,
        8.9,
-       4.8,
+       5.0,
+       1.7,
+       0.4
+      ],
+      [
+       11.8,
+       13.5,
+       6.7,
+       2.3,
+       0.6
+      ],
+      [
+       8.4,
+       8.7,
+       4.5,
        1.6,
        0.4
       ],
       [
-       12.2,
-       13.5,
-       6.5,
-       2.2,
-       0.5
-      ],
-      [
-       8.7,
-       8.7,
-       4.4,
-       1.5,
-       0.4
-      ],
-      [
-       3.9,
+       3.8,
        3.9,
        2.0,
        0.7,
@@ -9407,8 +8987,8 @@
       }
      ],
      "games": [
-      138,
-      111
+      139,
+      112
      ],
      "limited": []
     },
@@ -9421,34 +9001,34 @@
      "home_slug": "portsmouth",
      "away_slug": "birmingham",
      "pct": [
-      34,
-      29,
+      35,
+      28,
       37
      ],
      "proj": [
-      1.17,
+      1.21,
       1.25
      ],
      "top": [
       [
        1,
        1,
-       13.7
+       13.6
       ],
       [
        0,
        1,
-       10.5
+       10.1
       ],
       [
        1,
        0,
-       9.8
+       9.7
       ],
       [
        0,
        0,
-       9.6
+       9.2
       ],
       [
        1,
@@ -9458,37 +9038,37 @@
      ],
      "grid": [
       [
-       9.6,
-       10.5,
-       6.9,
-       2.9,
+       9.2,
+       10.1,
+       6.7,
+       2.8,
        0.9
       ],
       [
-       9.8,
-       13.7,
+       9.7,
+       13.6,
        8.1,
        3.4,
        1.1
       ],
       [
-       6.1,
-       7.6,
-       4.7,
+       6.2,
+       7.8,
+       4.9,
        2.0,
        0.6
       ],
       [
-       2.4,
-       3.0,
-       1.8,
+       2.5,
+       3.1,
+       2.0,
        0.8,
-       0.2
+       0.3
       ],
       [
-       0.7,
+       0.8,
        0.9,
-       0.5,
+       0.6,
        0.2,
        0.1
       ]
@@ -9511,8 +9091,8 @@
       }
      ],
      "games": [
-      111,
-      92
+      112,
+      93
      ],
      "limited": []
     },
@@ -9530,14 +9110,14 @@
       28
      ],
      "proj": [
-      1.56,
-      1.15
+      1.54,
+      1.16
      ],
      "top": [
       [
        1,
        1,
-       12.5
+       12.6
       ],
       [
        1,
@@ -9547,51 +9127,51 @@
       [
        2,
        1,
-       9.3
+       9.2
       ],
       [
        2,
        0,
-       8.1
+       7.9
       ],
       [
        0,
        0,
-       7.2
+       7.3
       ]
      ],
      "grid": [
       [
+       7.3,
        7.2,
-       7.0,
-       4.4,
-       1.7,
+       4.5,
+       1.8,
        0.5
       ],
       [
        9.7,
-       12.5,
-       6.9,
-       2.6,
+       12.6,
+       7.0,
+       2.7,
        0.8
       ],
       [
-       8.1,
-       9.3,
+       7.9,
+       9.2,
        5.4,
        2.1,
        0.6
       ],
       [
-       4.2,
-       4.9,
+       4.1,
+       4.8,
        2.8,
        1.1,
        0.3
       ],
       [
-       1.7,
-       1.9,
+       1.6,
+       1.8,
        1.1,
        0.4,
        0.1
@@ -9615,8 +9195,8 @@
       }
      ],
      "games": [
-      111,
-      65
+      112,
+      66
      ],
      "limited": []
     },
@@ -9629,29 +9209,29 @@
      "home_slug": "wolves",
      "away_slug": "millwall",
      "pct": [
-      56,
-      25,
+      57,
+      24,
       19
      ],
      "proj": [
       1.76,
-      0.94
+      0.91
      ],
      "top": [
       [
        1,
        1,
-       11.7
+       11.6
       ],
       [
        1,
        0,
-       11.2
+       11.6
       ],
       [
        2,
        0,
-       10.4
+       10.7
       ],
       [
        2,
@@ -9661,55 +9241,53 @@
       [
        0,
        0,
-       7.2
+       7.5
       ]
      ],
      "grid": [
       [
-       7.2,
+       7.5,
        5.7,
-       3.0,
+       2.9,
        0.9,
        0.2
       ],
       [
-       11.2,
-       11.7,
-       5.2,
-       1.7,
-       0.4
-      ],
-      [
-       10.4,
-       9.8,
-       4.6,
+       11.6,
+       11.6,
+       5.0,
        1.5,
        0.3
       ],
       [
-       6.1,
-       5.8,
-       2.7,
-       0.9,
+       10.7,
+       9.8,
+       4.4,
+       1.3,
+       0.3
+      ],
+      [
+       6.3,
+       5.7,
+       2.6,
+       0.8,
        0.2
       ],
       [
-       2.7,
+       2.8,
        2.5,
-       1.2,
-       0.4,
+       1.1,
+       0.3,
        0.1
       ]
      ],
      "new": [],
      "h2h": [],
      "games": [
-      19,
-      138
+      20,
+      139
      ],
-     "limited": [
-      "Wolves"
-     ]
+     "limited": []
     },
     {
      "id": "cardiff-vs-southampton-20261212",
@@ -9720,13 +9298,13 @@
      "home_slug": "cardiff",
      "away_slug": "southampton",
      "pct": [
+      23,
       22,
-      21,
-      57
+      55
      ],
      "proj": [
-      1.32,
-      2.18
+      1.31,
+      2.13
      ],
      "top": [
       [
@@ -9737,59 +9315,59 @@
       [
        1,
        1,
-       9.1
+       9.4
       ],
       [
        0,
        2,
-       7.2
+       7.3
       ],
       [
        1,
        3,
-       6.9
+       6.7
       ],
       [
-       2,
-       2,
-       6.2
+       0,
+       1,
+       6.4
       ]
      ],
      "grid": [
       [
-       3.5,
-       6.2,
-       7.2,
-       5.2,
-       2.9
+       3.7,
+       6.4,
+       7.3,
+       5.1,
+       2.7
       ],
       [
-       3.5,
-       9.1,
+       3.8,
+       9.4,
        9.5,
-       6.9,
-       3.8
+       6.7,
+       3.6
       ],
       [
+       2.8,
+       5.9,
+       6.3,
+       4.4,
+       2.4
+      ],
+      [
+       1.2,
        2.6,
-       5.7,
-       6.2,
-       4.5,
-       2.5
-      ],
-      [
-       1.1,
-       2.5,
        2.7,
-       2.0,
-       1.1
+       1.9,
+       1.0
       ],
       [
        0.4,
        0.8,
        0.9,
-       0.7,
-       0.4
+       0.6,
+       0.3
       ]
      ],
      "new": [],
@@ -9810,8 +9388,8 @@
       }
      ],
      "games": [
-      92,
-      92
+      93,
+      93
      ],
      "limited": []
     },
@@ -9824,87 +9402,85 @@
      "home_slug": "lincoln",
      "away_slug": "norwich",
      "pct": [
-      23,
-      24,
-      53
+      25,
+      25,
+      50
      ],
      "proj": [
-      1.12,
-      1.78
+      1.18,
+      1.73
      ],
      "top": [
       [
        1,
        1,
-       11.5
+       11.7
       ],
       [
        1,
        2,
-       9.8
+       9.6
       ],
       [
        0,
        1,
-       9.3
+       8.9
       ],
       [
        0,
        2,
-       8.7
+       8.2
       ],
       [
        2,
        1,
-       6.1
+       6.5
       ]
      ],
      "grid": [
       [
        6.0,
-       9.3,
-       8.7,
-       5.2,
-       2.3
+       8.9,
+       8.2,
+       4.7,
+       2.1
       ],
       [
+       5.9,
+       11.7,
+       9.6,
        5.6,
-       11.5,
-       9.8,
-       5.8,
-       2.6
+       2.4
       ],
       [
-       3.4,
-       6.1,
-       5.5,
-       3.2,
+       3.8,
+       6.5,
+       5.7,
+       3.3,
        1.4
       ],
       [
+       1.5,
+       2.6,
+       2.2,
        1.3,
-       2.3,
-       2.0,
-       1.2,
-       0.5
+       0.6
       ],
       [
        0.4,
-       0.6,
-       0.6,
-       0.3,
+       0.8,
+       0.7,
+       0.4,
        0.2
       ]
      ],
      "new": [],
      "h2h": [],
      "games": [
-      19,
+      20,
       139
      ],
-     "limited": [
-      "Lincoln"
-     ]
+     "limited": []
     },
     {
      "id": "west-brom-vs-sheffield-united-20261218",
@@ -9921,7 +9497,7 @@
      ],
      "proj": [
       1.34,
-      1.06
+      1.07
      ],
      "top": [
       [
@@ -9932,17 +9508,17 @@
       [
        1,
        0,
-       11.5
+       11.4
       ],
       [
        0,
        0,
-       9.7
+       9.6
       ],
       [
        0,
        1,
-       8.9
+       9.0
       ],
       [
        2,
@@ -9952,29 +9528,29 @@
      ],
      "grid": [
       [
-       9.7,
-       8.9,
-       5.1,
+       9.6,
+       9.0,
+       5.2,
        1.8,
        0.5
       ],
       [
-       11.5,
+       11.4,
        13.5,
-       6.8,
-       2.4,
-       0.6
+       6.9,
+       2.5,
+       0.7
       ],
       [
-       8.2,
+       8.0,
        8.6,
        4.6,
-       1.6,
+       1.7,
        0.4
       ],
       [
-       3.7,
-       3.9,
+       3.6,
+       3.8,
        2.1,
        0.7,
        0.2
@@ -10019,8 +9595,8 @@
       }
      ],
      "games": [
-      138,
-      111
+      139,
+      112
      ],
      "limited": []
     },
@@ -10033,24 +9609,24 @@
      "home_slug": "bristol-city",
      "away_slug": "cardiff",
      "pct": [
-      50,
-      24,
-      26
+      48,
+      25,
+      27
      ],
      "proj": [
-      1.81,
-      1.25
+      1.75,
+      1.27
      ],
      "top": [
       [
        1,
        1,
-       11.2
+       11.4
       ],
       [
        2,
        1,
-       9.6
+       9.5
       ],
       [
        1,
@@ -10060,47 +9636,47 @@
       [
        2,
        0,
-       7.7
+       7.5
       ],
       [
        1,
        2,
-       6.6
+       6.9
       ]
      ],
      "grid": [
       [
-       5.2,
-       5.3,
-       3.7,
-       1.5,
+       5.4,
+       5.6,
+       3.9,
+       1.7,
        0.5
       ],
       [
        8.0,
-       11.2,
-       6.6,
-       2.8,
+       11.4,
+       6.9,
+       2.9,
        0.9
       ],
       [
-       7.7,
-       9.6,
+       7.5,
+       9.5,
        6.0,
-       2.5,
+       2.6,
        0.8
       ],
       [
-       4.6,
-       5.8,
-       3.6,
+       4.4,
+       5.5,
+       3.5,
        1.5,
        0.5
       ],
       [
-       2.1,
-       2.6,
-       1.6,
+       1.9,
+       2.4,
+       1.5,
        0.7,
        0.2
       ]
@@ -10138,7 +9714,7 @@
      ],
      "games": [
       139,
-      92
+      93
      ],
      "limited": []
     },
@@ -10151,12 +9727,12 @@
      "home_slug": "millwall",
      "away_slug": "charlton",
      "pct": [
-      50,
+      51,
       28,
-      22
+      21
      ],
      "proj": [
-      1.44,
+      1.46,
       0.86
      ],
      "top": [
@@ -10168,56 +9744,56 @@
       [
        1,
        1,
-       13.1
+       13.0
       ],
       [
        0,
        0,
-       10.7
+       10.5
       ],
       [
        2,
        0,
-       10.4
+       10.5
       ],
       [
        2,
        1,
-       8.9
+       9.0
       ]
      ],
      "grid": [
       [
-       10.7,
-       8.0,
-       3.7,
-       1.1,
+       10.5,
+       7.9,
+       3.6,
+       1.0,
        0.2
       ],
       [
        13.8,
-       13.1,
-       5.4,
+       13.0,
+       5.3,
        1.5,
        0.3
       ],
       [
-       10.4,
-       8.9,
-       3.8,
+       10.5,
+       9.0,
+       3.9,
        1.1,
        0.2
       ],
       [
-       5.0,
-       4.3,
-       1.8,
+       5.1,
+       4.4,
+       1.9,
        0.5,
        0.1
       ],
       [
-       1.8,
-       1.5,
+       1.9,
+       1.6,
        0.7,
        0.2,
        0.0
@@ -10241,8 +9817,8 @@
       }
      ],
      "games": [
-      138,
-      65
+      139,
+      66
      ],
      "limited": []
     },
@@ -10255,29 +9831,29 @@
      "home_slug": "birmingham",
      "away_slug": "west-ham",
      "pct": [
-      40,
+      41,
       25,
-      35
+      34
      ],
      "proj": [
-      1.62,
+      1.68,
       1.52
      ],
      "top": [
       [
        1,
        1,
-       11.2
+       10.9
       ],
       [
        2,
        1,
-       8.6
+       8.7
       ],
       [
        1,
        2,
-       8.1
+       7.9
       ],
       [
        2,
@@ -10287,55 +9863,53 @@
       [
        1,
        0,
-       6.5
+       6.3
       ]
      ],
      "grid": [
       [
-       4.8,
-       6.0,
-       5.0,
-       2.5,
-       1.0
-      ],
-      [
-       6.5,
-       11.2,
-       8.1,
-       4.1,
-       1.6
-      ],
-      [
+       4.6,
        5.7,
-       8.6,
+       4.7,
+       2.4,
+       0.9
+      ],
+      [
+       6.3,
+       10.9,
+       7.9,
+       4.0,
+       1.5
+      ],
+      [
+       5.8,
+       8.7,
        6.6,
-       3.3,
+       3.4,
        1.3
       ],
       [
-       3.1,
-       4.7,
-       3.5,
-       1.8,
+       3.2,
+       4.9,
+       3.7,
+       1.9,
        0.7
       ],
       [
-       1.2,
-       1.9,
        1.4,
-       0.7,
+       2.1,
+       1.6,
+       0.8,
        0.3
       ]
      ],
      "new": [],
      "h2h": [],
      "games": [
-      92,
-      19
+      93,
+      20
      ],
-     "limited": [
-      "West Ham"
-     ]
+     "limited": []
     },
     {
      "id": "swansea-vs-preston-20261219",
@@ -10346,24 +9920,24 @@
      "home_slug": "swansea",
      "away_slug": "preston",
      "pct": [
-      53,
-      25,
+      52,
+      26,
       22
      ],
      "proj": [
-      1.66,
-      0.99
+      1.64,
+      0.98
      ],
      "top": [
       [
        1,
        1,
-       12.2
+       12.3
       ],
       [
        1,
        0,
-       11.2
+       11.4
       ],
       [
        2,
@@ -10378,20 +9952,20 @@
       [
        0,
        0,
-       7.6
+       7.9
       ]
      ],
      "grid": [
       [
-       7.6,
-       6.4,
-       3.4,
+       7.9,
+       6.6,
+       3.5,
        1.1,
        0.3
       ],
       [
-       11.2,
-       12.2,
+       11.4,
+       12.3,
        5.7,
        1.9,
        0.5
@@ -10399,22 +9973,22 @@
       [
        9.8,
        9.6,
-       4.8,
-       1.6,
+       4.7,
+       1.5,
        0.4
       ],
       [
        5.4,
-       5.4,
+       5.2,
        2.6,
-       0.9,
+       0.8,
        0.2
       ],
       [
-       2.3,
        2.2,
+       2.1,
        1.1,
-       0.4,
+       0.3,
        0.1
       ]
      ],
@@ -10457,8 +10031,8 @@
       }
      ],
      "games": [
-      138,
-      138
+      139,
+      139
      ],
      "limited": []
     },
@@ -10471,74 +10045,74 @@
      "home_slug": "watford",
      "away_slug": "bolton",
      "pct": [
-      39,
-      26,
-      35
+      38,
+      25,
+      37
      ],
      "proj": [
-      1.53,
-      1.44
+      1.55,
+      1.5
      ],
      "top": [
       [
        1,
        1,
-       11.8
+       11.6
       ],
       [
        2,
        1,
-       8.6
+       8.5
       ],
       [
        1,
        2,
-       8.1
+       8.3
       ],
       [
        1,
        0,
-       7.2
-      ],
-      [
-       0,
-       1,
        6.8
+      ],
+      [
+       0,
+       1,
+       6.6
       ]
      ],
      "grid": [
       [
-       5.6,
-       6.8,
        5.3,
-       2.6,
-       0.9
+       6.6,
+       5.4,
+       2.7,
+       1.0
       ],
       [
-       7.2,
-       11.8,
-       8.1,
-       3.9,
-       1.4
+       6.8,
+       11.6,
+       8.3,
+       4.1,
+       1.6
       ],
       [
-       6.0,
-       8.6,
-       6.2,
-       3.0,
-       1.1
-      ],
-      [
-       3.1,
-       4.4,
+       5.7,
+       8.5,
+       6.4,
        3.2,
-       1.5,
+       1.2
+      ],
+      [
+       2.9,
+       4.4,
+       3.3,
+       1.7,
        0.6
       ],
       [
-       1.2,
+       1.1,
        1.7,
-       1.2,
+       1.3,
        0.6,
        0.2
       ]
@@ -10546,12 +10120,10 @@
      "new": [],
      "h2h": [],
      "games": [
-      138,
-      19
+      139,
+      20
      ],
-     "limited": [
-      "Bolton"
-     ]
+     "limited": []
     },
     {
      "id": "middlesbrough-vs-portsmouth-20261219",
@@ -10563,72 +10135,72 @@
      "away_slug": "portsmouth",
      "pct": [
       57,
-      24,
-      19
+      25,
+      18
      ],
      "proj": [
-      1.76,
-      0.91
+      1.74,
+      0.88
      ],
      "top": [
       [
        1,
        0,
+       12.1
+      ],
+      [
+       1,
+       1,
        11.7
       ],
       [
-       1,
-       1,
-       11.6
-      ],
-      [
        2,
        0,
-       10.8
+       11.0
       ],
       [
        2,
        1,
-       9.8
+       9.7
       ],
       [
        0,
        0,
-       7.5
+       7.8
       ]
      ],
      "grid": [
       [
-       7.5,
-       5.8,
-       2.9,
-       0.9,
-       0.2
-      ],
-      [
-       11.7,
-       11.6,
-       5.0,
-       1.5,
-       0.3
-      ],
-      [
-       10.8,
-       9.8,
-       4.4,
-       1.3,
-       0.3
-      ],
-      [
-       6.3,
-       5.7,
-       2.6,
+       7.8,
+       5.9,
+       2.8,
        0.8,
        0.2
       ],
       [
-       2.8,
+       12.1,
+       11.7,
+       4.9,
+       1.5,
+       0.3
+      ],
+      [
+       11.0,
+       9.7,
+       4.3,
+       1.3,
+       0.3
+      ],
+      [
+       6.4,
+       5.6,
        2.5,
+       0.7,
+       0.2
+      ],
+      [
+       2.8,
+       2.4,
        1.1,
        0.3,
        0.1
@@ -10666,8 +10238,8 @@
       }
      ],
      "games": [
-      138,
-      111
+      139,
+      112
      ],
      "limited": []
     },
@@ -10680,75 +10252,75 @@
      "home_slug": "norwich",
      "away_slug": "wolves",
      "pct": [
-      36,
+      35,
       26,
-      38
+      39
      ],
      "proj": [
-      1.47,
+      1.4,
       1.51
      ],
      "top": [
       [
        1,
        1,
-       11.9
+       12.1
       ],
       [
        1,
        2,
-       8.5
+       8.7
       ],
       [
        2,
        1,
-       8.3
+       8.1
       ],
       [
        0,
        1,
+       7.6
+      ],
+      [
+       1,
+       0,
        7.1
-      ],
-      [
-       1,
-       0,
-       6.9
       ]
      ],
      "grid": [
       [
-       5.7,
-       7.1,
-       5.8,
-       2.9,
-       1.1
-      ],
-      [
-       6.9,
-       11.9,
-       8.5,
-       4.3,
-       1.6
-      ],
-      [
-       5.5,
-       8.3,
+       6.0,
+       7.6,
        6.2,
        3.1,
        1.2
       ],
       [
-       2.7,
-       4.1,
-       3.1,
-       1.5,
-       0.6
+       7.1,
+       12.1,
+       8.7,
+       4.4,
+       1.6
       ],
       [
+       5.4,
+       8.1,
+       6.1,
+       3.1,
+       1.2
+      ],
+      [
+       2.5,
+       3.8,
+       2.9,
+       1.4,
+       0.5
+      ],
+      [
+       0.9,
+       1.3,
        1.0,
-       1.5,
-       1.1,
-       0.6,
+       0.5,
        0.2
       ]
      ],
@@ -10756,11 +10328,9 @@
      "h2h": [],
      "games": [
       139,
-      19
+      20
      ],
-     "limited": [
-      "Wolves"
-     ]
+     "limited": []
     },
     {
      "id": "burnley-vs-stoke-20261219",
@@ -10771,73 +10341,73 @@
      "home_slug": "burnley",
      "away_slug": "stoke",
      "pct": [
-      46,
+      47,
       28,
-      26
+      25
      ],
      "proj": [
-      1.44,
-      1.03
+      1.45,
+      0.99
      ],
      "top": [
       [
        1,
        1,
-       13.2
+       13.1
       ],
       [
        1,
        0,
-       11.5
+       12.0
       ],
       [
        0,
+       0,
+       9.3
+      ],
+      [
+       2,
        0,
        9.1
       ],
       [
        2,
        1,
-       9.0
-      ],
-      [
-       2,
-       0,
-       8.7
+       9.1
       ]
      ],
      "grid": [
       [
-       9.1,
-       8.1,
-       4.5,
-       1.6,
-       0.4
-      ],
-      [
-       11.5,
-       13.2,
-       6.5,
-       2.2,
-       0.6
-      ],
-      [
-       8.7,
-       9.0,
-       4.7,
-       1.6,
-       0.4
-      ],
-      [
-       4.2,
+       9.3,
+       8.0,
        4.3,
+       1.4,
+       0.4
+      ],
+      [
+       12.0,
+       13.1,
+       6.2,
+       2.1,
+       0.5
+      ],
+      [
+       9.1,
+       9.1,
+       4.5,
+       1.5,
+       0.4
+      ],
+      [
+       4.4,
+       4.4,
        2.2,
-       0.8,
+       0.7,
        0.2
       ],
       [
-       1.5,
-       1.5,
+       1.6,
+       1.6,
        0.8,
        0.3,
        0.1
@@ -10861,8 +10431,8 @@
       }
      ],
      "games": [
-      65,
-      138
+      66,
+      139
      ],
      "limited": []
     },
@@ -10875,29 +10445,29 @@
      "home_slug": "derby",
      "away_slug": "lincoln",
      "pct": [
-      53,
+      52,
       26,
-      21
+      22
      ],
      "proj": [
-      1.65,
-      0.94
+      1.63,
+      0.97
      ],
      "top": [
       [
        1,
        1,
-       12.2
+       12.3
       ],
       [
        1,
        0,
-       11.8
+       11.5
       ],
       [
        2,
        0,
-       10.2
+       9.9
       ],
       [
        2,
@@ -10907,41 +10477,41 @@
       [
        0,
        0,
-       8.1
+       8.0
       ]
      ],
      "grid": [
       [
-       8.1,
-       6.4,
-       3.3,
-       1.0,
-       0.2
-      ],
-      [
-       11.8,
-       12.2,
-       5.5,
-       1.7,
-       0.4
-      ],
-      [
-       10.2,
-       9.6,
-       4.5,
-       1.4,
+       8.0,
+       6.6,
+       3.5,
+       1.1,
        0.3
       ],
       [
-       5.6,
-       5.3,
+       11.5,
+       12.3,
+       5.7,
+       1.8,
+       0.4
+      ],
+      [
+       9.9,
+       9.6,
+       4.6,
+       1.5,
+       0.4
+      ],
+      [
+       5.4,
+       5.2,
        2.5,
        0.8,
        0.2
       ],
       [
-       2.3,
        2.2,
+       2.1,
        1.0,
        0.3,
        0.1
@@ -10950,12 +10520,10 @@
      "new": [],
      "h2h": [],
      "games": [
-      111,
-      19
+      112,
+      20
      ],
-     "limited": [
-      "Lincoln"
-     ]
+     "limited": []
     },
     {
      "id": "wrexham-vs-qpr-20261219",
@@ -10966,24 +10534,24 @@
      "home_slug": "wrexham",
      "away_slug": "qpr",
      "pct": [
-      47,
+      48,
       26,
-      27
+      26
      ],
      "proj": [
       1.57,
-      1.13
+      1.1
      ],
      "top": [
       [
        1,
        1,
-       12.5
+       12.6
       ],
       [
        1,
        0,
-       9.9
+       10.3
       ],
       [
        2,
@@ -10993,45 +10561,45 @@
       [
        2,
        0,
-       8.3
+       8.5
       ],
       [
        0,
        0,
-       7.3
+       7.5
       ]
      ],
      "grid": [
       [
-       7.3,
+       7.5,
        7.0,
-       4.3,
-       1.6,
-       0.5
+       4.2,
+       1.5,
+       0.4
       ],
       [
-       9.9,
-       12.5,
-       6.7,
-       2.5,
+       10.3,
+       12.6,
+       6.6,
+       2.4,
        0.7
       ],
       [
-       8.3,
+       8.5,
        9.4,
-       5.3,
-       2.0,
-       0.6
+       5.2,
+       1.9,
+       0.5
       ],
       [
-       4.3,
+       4.5,
        4.9,
-       2.8,
+       2.7,
        1.0,
        0.3
       ],
       [
-       1.7,
+       1.8,
        1.9,
        1.1,
        0.4,
@@ -11056,8 +10624,8 @@
       }
      ],
      "games": [
-      65,
-      138
+      66,
+      139
      ],
      "limited": []
     },
@@ -11076,13 +10644,13 @@
      ],
      "proj": [
       1.95,
-      0.88
+      0.89
      ],
      "top": [
       [
        2,
        0,
-       11.2
+       11.1
       ],
       [
        1,
@@ -11092,7 +10660,7 @@
       [
        1,
        1,
-       10.6
+       10.7
       ],
       [
        2,
@@ -11102,7 +10670,7 @@
       [
        3,
        0,
-       7.3
+       7.2
       ]
      ],
      "grid": [
@@ -11111,27 +10679,27 @@
        4.7,
        2.3,
        0.7,
-       0.1
+       0.2
       ],
       [
        10.9,
-       10.6,
+       10.7,
        4.5,
-       1.3,
+       1.4,
        0.3
       ],
       [
-       11.2,
+       11.1,
        9.9,
        4.4,
        1.3,
        0.3
       ],
       [
-       7.3,
+       7.2,
        6.4,
-       2.8,
-       0.8,
+       2.9,
+       0.9,
        0.2
       ],
       [
@@ -11174,8 +10742,8 @@
       }
      ],
      "games": [
-      92,
-      138
+      93,
+      139
      ],
      "limited": []
     },
@@ -11188,29 +10756,29 @@
      "home_slug": "bolton",
      "away_slug": "burnley",
      "pct": [
-      37,
+      38,
       24,
-      39
+      38
      ],
      "proj": [
-      1.64,
-      1.66
+      1.63,
+      1.62
      ],
      "top": [
       [
        1,
        1,
-       10.5
-      ],
-      [
-       1,
-       2,
-       8.4
+       10.7
       ],
       [
        2,
        1,
-       8.2
+       8.3
+      ],
+      [
+       1,
+       2,
+       8.3
       ],
       [
        2,
@@ -11218,57 +10786,55 @@
        6.8
       ],
       [
-       0,
        1,
-       5.6
+       0,
+       5.8
       ]
      ],
      "grid": [
       [
-       4.2,
-       5.6,
+       4.4,
+       5.7,
        5.1,
-       2.8,
-       1.2
-      ],
-      [
-       5.5,
-       10.5,
-       8.4,
-       4.6,
-       1.9
-      ],
-      [
-       4.9,
-       8.2,
-       6.8,
-       3.8,
-       1.6
-      ],
-      [
        2.7,
+       1.1
+      ],
+      [
+       5.8,
+       10.7,
+       8.3,
+       4.5,
+       1.8
+      ],
+      [
+       5.1,
+       8.3,
+       6.8,
+       3.7,
+       1.5
+      ],
+      [
+       2.8,
        4.5,
        3.7,
-       2.1,
-       0.9
+       2.0,
+       0.8
       ],
       [
        1.1,
-       1.8,
+       1.9,
        1.5,
        0.8,
-       0.4
+       0.3
       ]
      ],
      "new": [],
      "h2h": [],
      "games": [
-      19,
-      65
+      20,
+      66
      ],
-     "limited": [
-      "Bolton"
-     ]
+     "limited": []
     },
     {
      "id": "sheffield-united-vs-middlesbrough-20261226",
@@ -11279,13 +10845,13 @@
      "home_slug": "sheffield-united",
      "away_slug": "middlesbrough",
      "pct": [
-      39,
+      38,
       27,
-      34
+      35
      ],
      "proj": [
-      1.4,
-      1.29
+      1.37,
+      1.31
      ],
      "top": [
       [
@@ -11296,56 +10862,56 @@
       [
        1,
        0,
-       8.9
+       8.7
       ],
       [
        2,
        1,
-       8.6
+       8.4
       ],
       [
        0,
        1,
-       8.2
+       8.3
       ],
       [
        1,
        2,
-       7.9
+       8.1
       ]
      ],
      "grid": [
       [
        7.4,
-       8.2,
-       5.7,
-       2.4,
+       8.3,
+       5.9,
+       2.6,
        0.8
       ],
       [
-       8.9,
+       8.7,
        12.9,
-       7.9,
-       3.4,
-       1.1
+       8.1,
+       3.5,
+       1.2
       ],
       [
-       6.6,
-       8.6,
+       6.4,
+       8.4,
        5.5,
        2.4,
        0.8
       ],
       [
-       3.1,
-       4.0,
-       2.6,
+       2.9,
+       3.9,
+       2.5,
        1.1,
        0.4
       ],
       [
-       1.1,
-       1.4,
+       1.0,
+       1.3,
        0.9,
        0.4,
        0.1
@@ -11383,8 +10949,8 @@
       }
      ],
      "games": [
-      111,
-      138
+      112,
+      139
      ],
      "limited": []
     },
@@ -11402,8 +10968,8 @@
       24
      ],
      "proj": [
-      1.41,
-      0.92
+      1.43,
+      0.94
      ],
      "top": [
       [
@@ -11414,50 +10980,50 @@
       [
        1,
        0,
-       13.1
+       12.8
       ],
       [
        0,
        0,
-       10.3
+       10.0
       ],
       [
        2,
        0,
-       9.7
+       9.6
       ],
       [
        2,
        1,
-       8.9
+       9.0
       ]
      ],
      "grid": [
       [
-       10.3,
-       8.3,
+       10.0,
+       8.1,
        4.1,
-       1.2,
+       1.3,
        0.3
       ],
       [
-       13.1,
+       12.8,
        13.2,
-       5.8,
+       5.9,
        1.8,
        0.4
       ],
       [
-       9.7,
-       8.9,
-       4.1,
-       1.2,
+       9.6,
+       9.0,
+       4.2,
+       1.3,
        0.3
       ],
       [
        4.6,
-       4.2,
-       1.9,
+       4.3,
+       2.0,
        0.6,
        0.1
       ],
@@ -11466,7 +11032,7 @@
        1.5,
        0.7,
        0.2,
-       0.0
+       0.1
       ]
      ],
      "new": [],
@@ -11501,8 +11067,8 @@
       }
      ],
      "games": [
-      111,
-      138
+      112,
+      139
      ],
      "limited": []
     },
@@ -11520,69 +11086,69 @@
       37
      ],
      "proj": [
-      1.14,
-      1.2
+      1.19,
+      1.24
      ],
      "top": [
       [
        1,
        1,
-       13.8
+       13.6
       ],
       [
        0,
        1,
-       10.9
+       10.3
       ],
       [
        1,
        0,
-       10.3
+       9.9
       ],
       [
        0,
        0,
-       10.3
+       9.5
       ],
       [
        1,
        2,
-       7.9
+       8.0
       ]
      ],
      "grid": [
       [
+       9.5,
        10.3,
-       10.9,
-       7.0,
+       6.7,
        2.8,
-       0.8
-      ],
-      [
-       10.3,
-       13.8,
-       7.9,
-       3.2,
        0.9
       ],
       [
-       6.3,
-       7.5,
-       4.5,
-       1.8,
-       0.5
+       9.9,
+       13.6,
+       8.0,
+       3.3,
+       1.0
       ],
       [
-       2.4,
-       2.8,
-       1.7,
-       0.7,
+       6.3,
+       7.7,
+       4.8,
+       2.0,
+       0.6
+      ],
+      [
+       2.5,
+       3.1,
+       1.9,
+       0.8,
        0.2
       ],
       [
        0.7,
-       0.8,
-       0.5,
+       0.9,
+       0.6,
        0.2,
        0.1
       ]
@@ -11619,8 +11185,8 @@
       }
      ],
      "games": [
-      138,
-      92
+      139,
+      93
      ],
      "limited": []
     },
@@ -11633,87 +11199,85 @@
      "home_slug": "west-ham",
      "away_slug": "norwich",
      "pct": [
-      53,
-      21,
-      26
+      51,
+      22,
+      27
      ],
      "proj": [
-      2.15,
-      1.46
+      2.08,
+      1.5
      ],
      "top": [
+      [
+       1,
+       1,
+       9.1
+      ],
       [
        2,
        1,
        9.1
       ],
       [
-       1,
-       1,
-       8.9
+       2,
+       2,
+       6.8
       ],
       [
+       1,
        2,
-       2,
-       6.7
+       6.5
       ],
       [
        3,
        1,
-       6.5
-      ],
-      [
-       2,
-       0,
-       6.2
+       6.3
       ]
      ],
      "grid": [
       [
+       3.2,
+       3.7,
        3.1,
-       3.5,
-       2.9,
-       1.4,
-       0.5
+       1.6,
+       0.6
       ],
       [
        5.4,
-       8.9,
-       6.2,
-       3.0,
-       1.1
-      ],
-      [
-       6.2,
        9.1,
-       6.7,
-       3.3,
+       6.5,
+       3.2,
        1.2
       ],
       [
-       4.5,
-       6.5,
-       4.8,
+       6.0,
+       9.1,
+       6.8,
+       3.4,
+       1.3
+      ],
+      [
+       4.2,
+       6.3,
+       4.7,
        2.3,
        0.9
       ],
       [
+       2.2,
+       3.3,
        2.4,
-       3.5,
-       2.6,
-       1.3,
+       1.2,
        0.5
       ]
      ],
      "new": [],
      "h2h": [],
      "games": [
-      19,
+      20,
       139
      ],
-     "limited": [
-      "West Ham"
-     ]
+     "limited": []
     },
     {
      "id": "wolves-vs-swansea-20261226",
@@ -11724,13 +11288,13 @@
      "home_slug": "wolves",
      "away_slug": "swansea",
      "pct": [
-      56,
+      57,
       24,
-      20
+      19
      ],
      "proj": [
-      1.82,
-      1.01
+      1.81,
+      0.95
      ],
      "top": [
       [
@@ -11741,7 +11305,12 @@
       [
        1,
        0,
-       10.2
+       10.9
+      ],
+      [
+       2,
+       0,
+       10.3
       ],
       [
        2,
@@ -11749,62 +11318,55 @@
        9.9
       ],
       [
-       2,
-       0,
-       9.8
-      ],
-      [
        0,
        0,
-       6.5
+       6.9
       ]
      ],
      "grid": [
       [
-       6.5,
-       5.4,
-       3.0,
-       1.0,
-       0.3
-      ],
-      [
-       10.2,
-       11.4,
+       6.9,
        5.5,
-       1.9,
-       0.5
+       2.9,
+       0.9,
+       0.2
       ],
       [
-       9.8,
-       9.9,
-       5.0,
-       1.7,
+       10.9,
+       11.4,
+       5.2,
+       1.6,
        0.4
       ],
       [
-       5.9,
-       6.0,
-       3.0,
-       1.0,
-       0.3
+       10.3,
+       9.9,
+       4.7,
+       1.5,
+       0.4
       ],
       [
+       6.2,
+       5.9,
+       2.8,
+       0.9,
+       0.2
+      ],
+      [
+       2.8,
        2.7,
-       2.7,
-       1.4,
-       0.5,
+       1.3,
+       0.4,
        0.1
       ]
      ],
      "new": [],
      "h2h": [],
      "games": [
-      19,
-      138
+      20,
+      139
      ],
-     "limited": [
-      "Wolves"
-     ]
+     "limited": []
     },
     {
      "id": "qpr-vs-bristol-city-20261226",
@@ -11820,8 +11382,8 @@
       26
      ],
      "proj": [
-      1.52,
-      1.09
+      1.53,
+      1.07
      ],
      "top": [
       [
@@ -11832,7 +11394,7 @@
       [
        1,
        0,
-       10.6
+       10.8
       ],
       [
        2,
@@ -11842,48 +11404,48 @@
       [
        2,
        0,
-       8.5
+       8.7
       ],
       [
        0,
        0,
-       8.0
+       8.1
       ]
      ],
      "grid": [
       [
-       8.0,
+       8.1,
        7.4,
-       4.4,
-       1.6,
+       4.3,
+       1.5,
        0.4
       ],
       [
-       10.6,
+       10.8,
        12.8,
-       6.6,
-       2.4,
-       0.7
+       6.5,
+       2.3,
+       0.6
       ],
       [
-       8.5,
+       8.7,
        9.3,
        5.0,
        1.8,
        0.5
       ],
       [
-       4.3,
+       4.4,
        4.7,
-       2.6,
+       2.5,
        0.9,
-       0.3
+       0.2
       ],
       [
-       1.6,
+       1.7,
        1.8,
        1.0,
-       0.4,
+       0.3,
        0.1
       ]
      ],
@@ -11926,7 +11488,7 @@
       }
      ],
      "games": [
-      138,
+      139,
       139
      ],
      "limited": []
@@ -11940,74 +11502,74 @@
      "home_slug": "stoke",
      "away_slug": "wrexham",
      "pct": [
-      40,
+      38,
       29,
-      31
+      33
      ],
      "proj": [
-      1.29,
-      1.12
+      1.25,
+      1.14
      ],
      "top": [
       [
        1,
        1,
-       13.6
+       13.7
       ],
       [
        1,
        0,
-       10.9
-      ],
-      [
-       0,
-       0,
-       9.6
+       10.8
       ],
       [
        0,
        1,
-       9.4
+       9.8
+      ],
+      [
+       0,
+       0,
+       9.8
       ],
       [
        2,
        1,
-       8.4
+       8.2
       ]
      ],
      "grid": [
       [
-       9.6,
-       9.4,
-       5.6,
-       2.1,
-       0.6
+       9.8,
+       9.8,
+       6.0,
+       2.3,
+       0.7
       ],
       [
-       10.9,
-       13.6,
-       7.3,
-       2.7,
+       10.8,
+       13.7,
+       7.5,
+       2.8,
        0.8
       ],
       [
-       7.5,
-       8.4,
+       7.1,
+       8.2,
        4.7,
        1.8,
        0.5
       ],
       [
-       3.2,
-       3.6,
-       2.0,
-       0.8,
+       3.0,
+       3.4,
+       1.9,
+       0.7,
        0.2
       ],
       [
-       1.0,
-       1.2,
-       0.7,
+       0.9,
+       1.1,
+       0.6,
        0.2,
        0.1
       ]
@@ -12030,8 +11592,8 @@
       }
      ],
      "games": [
-      138,
-      65
+      139,
+      66
      ],
      "limited": []
     },
@@ -12044,12 +11606,12 @@
      "home_slug": "cardiff",
      "away_slug": "millwall",
      "pct": [
-      34,
-      26,
+      35,
+      25,
       40
      ],
      "proj": [
-      1.41,
+      1.42,
       1.54
      ],
      "top": [
@@ -12061,17 +11623,17 @@
       [
        1,
        2,
-       8.8
+       8.7
       ],
       [
        2,
        1,
-       8.0
+       8.1
       ],
       [
        0,
        1,
-       7.5
+       7.4
       ],
       [
        1,
@@ -12081,28 +11643,28 @@
      ],
      "grid": [
       [
-       5.8,
-       7.5,
-       6.2,
-       3.2,
+       5.7,
+       7.4,
+       6.1,
+       3.1,
        1.2
       ],
       [
        6.8,
        11.9,
-       8.8,
+       8.7,
        4.5,
        1.7
       ],
       [
-       5.2,
-       8.0,
+       5.3,
+       8.1,
        6.2,
        3.2,
        1.2
       ],
       [
-       2.4,
+       2.5,
        3.8,
        2.9,
        1.5,
@@ -12110,7 +11672,7 @@
       ],
       [
        0.9,
-       1.3,
+       1.4,
        1.0,
        0.5,
        0.2
@@ -12148,8 +11710,8 @@
       }
      ],
      "games": [
-      92,
-      138
+      93,
+      139
      ],
      "limited": []
     },
@@ -12162,87 +11724,85 @@
      "home_slug": "lincoln",
      "away_slug": "west-brom",
      "pct": [
-      23,
-      28,
-      49
+      25,
+      29,
+      46
      ],
      "proj": [
-      0.92,
-      1.46
+      0.96,
+      1.4
      ],
      "top": [
       [
        1,
        1,
-       13.0
+       13.3
       ],
       [
        0,
        1,
-       12.8
+       12.6
+      ],
+      [
+       0,
+       0,
+       10.1
       ],
       [
        0,
        2,
-       9.8
-      ],
-      [
-       0,
-       0,
-       9.8
+       9.2
       ],
       [
        1,
        2,
-       9.1
+       8.9
       ]
      ],
      "grid": [
       [
-       9.8,
-       12.8,
-       9.8,
-       4.8,
-       1.8
+       10.1,
+       12.6,
+       9.2,
+       4.3,
+       1.5
       ],
       [
-       7.9,
-       13.0,
-       9.1,
+       8.5,
+       13.3,
+       8.9,
+       4.1,
+       1.4
+      ],
+      [
        4.4,
-       1.6
-      ],
-      [
-       3.9,
-       5.7,
-       4.2,
+       6.1,
+       4.3,
        2.0,
        0.7
       ],
       [
-       1.2,
-       1.8,
-       1.3,
+       1.4,
+       2.0,
+       1.4,
        0.6,
        0.2
       ],
       [
        0.3,
-       0.4,
+       0.5,
        0.3,
-       0.1,
+       0.2,
        0.1
       ]
      ],
      "new": [],
      "h2h": [],
      "games": [
-      19,
-      138
+      20,
+      139
      ],
-     "limited": [
-      "Lincoln"
-     ]
+     "limited": []
     },
     {
      "id": "preston-vs-derby-20261226",
@@ -12253,74 +11813,74 @@
      "home_slug": "preston",
      "away_slug": "derby",
      "pct": [
-      42,
+      40,
       28,
-      30
+      32
      ],
      "proj": [
-      1.37,
-      1.13
+      1.32,
+      1.16
      ],
      "top": [
       [
        1,
        1,
-       13.4
+       13.5
       ],
       [
        1,
        0,
-       10.6
+       10.5
+      ],
+      [
+       0,
+       1,
+       9.1
       ],
       [
        0,
        0,
-       8.9
+       9.0
       ],
       [
        2,
        1,
-       8.7
-      ],
-      [
-       0,
-       1,
-       8.7
+       8.5
       ]
      ],
      "grid": [
       [
-       8.9,
-       8.7,
-       5.3,
-       2.0,
+       9.0,
+       9.1,
+       5.6,
+       2.2,
        0.6
       ],
       [
-       10.6,
-       13.4,
-       7.2,
-       2.7,
+       10.5,
+       13.5,
+       7.4,
+       2.9,
        0.8
       ],
       [
-       7.7,
-       8.7,
+       7.3,
+       8.5,
        4.9,
-       1.8,
+       1.9,
        0.5
       ],
       [
-       3.5,
-       4.0,
+       3.2,
+       3.7,
        2.2,
        0.8,
        0.2
       ],
       [
+       1.1,
        1.2,
-       1.4,
-       0.8,
+       0.7,
        0.3,
        0.1
       ]
@@ -12357,8 +11917,8 @@
       }
      ],
      "games": [
-      138,
-      111
+      139,
+      112
      ],
      "limited": []
     },
@@ -12376,8 +11936,8 @@
       51
      ],
      "proj": [
-      1.01,
-      1.62
+      0.99,
+      1.61
      ],
      "top": [
       [
@@ -12388,7 +11948,12 @@
       [
        0,
        1,
-       11.1
+       11.4
+      ],
+      [
+       0,
+       2,
+       9.6
       ],
       [
        1,
@@ -12397,43 +11962,38 @@
       ],
       [
        0,
-       2,
-       9.4
-      ],
-      [
        0,
-       0,
-       7.8
+       8.0
       ]
      ],
      "grid": [
       [
-       7.8,
-       11.1,
-       9.4,
-       5.1,
+       8.0,
+       11.4,
+       9.6,
+       5.2,
        2.1
       ],
       [
-       6.7,
+       6.8,
        12.4,
        9.5,
        5.1,
        2.1
       ],
       [
-       3.7,
-       6.0,
-       4.8,
-       2.6,
+       3.6,
+       5.9,
+       4.7,
+       2.5,
        1.0
       ],
       [
        1.2,
-       2.0,
+       1.9,
        1.6,
-       0.9,
-       0.4
+       0.8,
+       0.3
       ],
       [
        0.3,
@@ -12461,8 +12021,8 @@
       }
      ],
      "games": [
-      65,
-      92
+      66,
+      93
      ],
      "limited": []
     },
@@ -12475,29 +12035,29 @@
      "home_slug": "wrexham",
      "away_slug": "blackburn",
      "pct": [
-      48,
+      49,
       27,
-      25
+      24
      ],
      "proj": [
-      1.48,
+      1.5,
       0.98
      ],
      "top": [
       [
        1,
        1,
-       13.0
+       12.9
       ],
       [
        1,
        0,
-       12.0
+       11.9
       ],
       [
        2,
        0,
-       9.3
+       9.4
       ],
       [
        2,
@@ -12507,42 +12067,42 @@
       [
        0,
        0,
-       9.1
+       9.0
       ]
      ],
      "grid": [
       [
-       9.1,
-       7.8,
-       4.1,
-       1.4,
+       9.0,
+       7.6,
+       4.0,
+       1.3,
        0.3
       ],
       [
-       12.0,
-       13.0,
-       6.1,
+       11.9,
+       12.9,
+       6.0,
        2.0,
        0.5
       ],
       [
-       9.3,
+       9.4,
        9.2,
        4.5,
        1.5,
        0.4
       ],
       [
+       4.7,
        4.6,
-       4.5,
-       2.2,
+       2.3,
        0.7,
        0.2
       ],
       [
+       1.8,
        1.7,
-       1.7,
-       0.8,
+       0.9,
        0.3,
        0.1
       ]
@@ -12572,8 +12132,8 @@
       }
      ],
      "games": [
-      65,
-      138
+      66,
+      139
      ],
      "limited": []
     },
@@ -12587,71 +12147,71 @@
      "away_slug": "preston",
      "pct": [
       54,
-      26,
-      20
+      27,
+      19
      ],
      "proj": [
-      1.58,
-      0.85
+      1.55,
+      0.84
      ],
      "top": [
       [
        1,
        0,
-       13.3
+       13.7
       ],
       [
        1,
        1,
-       12.4
+       12.5
       ],
       [
        2,
        0,
-       11.0
+       11.1
       ],
       [
        0,
        0,
-       9.4
+       9.8
       ],
       [
        2,
        1,
-       9.3
+       9.2
       ]
      ],
      "grid": [
       [
-       9.4,
-       6.9,
+       9.8,
+       7.1,
        3.2,
        0.9,
        0.2
       ],
       [
-       13.3,
-       12.4,
+       13.7,
+       12.5,
        5.0,
        1.4,
        0.3
       ],
       [
-       11.0,
-       9.3,
-       4.0,
+       11.1,
+       9.2,
+       3.9,
        1.1,
        0.2
       ],
       [
-       5.8,
-       4.9,
-       2.1,
+       5.7,
+       4.8,
+       2.0,
        0.6,
        0.1
       ],
       [
-       2.3,
+       2.2,
        1.9,
        0.8,
        0.2,
@@ -12697,8 +12257,8 @@
       }
      ],
      "games": [
-      138,
-      138
+      139,
+      139
      ],
      "limited": []
     },
@@ -12711,13 +12271,13 @@
      "home_slug": "derby",
      "away_slug": "sheffield-united",
      "pct": [
-      33,
-      28,
+      34,
+      27,
       39
      ],
      "proj": [
-      1.21,
-      1.36
+      1.25,
+      1.35
      ],
      "top": [
       [
@@ -12728,12 +12288,12 @@
       [
        0,
        1,
-       9.8
+       9.4
       ],
       [
        1,
        0,
-       8.7
+       8.6
       ],
       [
        1,
@@ -12743,42 +12303,42 @@
       [
        0,
        0,
-       8.3
+       8.0
       ]
      ],
      "grid": [
       [
-       8.3,
-       9.8,
-       7.1,
-       3.2,
-       1.1
+       8.0,
+       9.4,
+       6.8,
+       3.1,
+       1.0
       ],
       [
-       8.7,
+       8.6,
        13.2,
        8.5,
-       3.9,
+       3.8,
        1.3
       ],
       [
-       5.6,
-       7.6,
-       5.2,
-       2.3,
+       5.8,
+       7.8,
+       5.3,
+       2.4,
        0.8
       ],
       [
-       2.3,
-       3.1,
-       2.1,
-       0.9,
+       2.4,
+       3.3,
+       2.2,
+       1.0,
        0.3
       ],
       [
        0.7,
-       0.9,
-       0.6,
+       1.0,
+       0.7,
        0.3,
        0.1
       ]
@@ -12822,8 +12382,8 @@
       }
      ],
      "games": [
-      111,
-      111
+      112,
+      112
      ],
      "limited": []
     },
@@ -12836,29 +12396,29 @@
      "home_slug": "swansea",
      "away_slug": "qpr",
      "pct": [
-      47,
-      26,
+      46,
+      27,
       27
      ],
      "proj": [
-      1.57,
+      1.54,
       1.12
      ],
      "top": [
       [
        1,
        1,
-       12.5
+       12.7
       ],
       [
        1,
        0,
-       10.0
+       10.2
       ],
       [
        2,
        1,
-       9.4
+       9.3
       ],
       [
        2,
@@ -12868,42 +12428,42 @@
       [
        0,
        0,
-       7.4
+       7.6
       ]
      ],
      "grid": [
       [
-       7.4,
-       7.0,
-       4.3,
+       7.6,
+       7.2,
+       4.4,
        1.6,
-       0.4
+       0.5
       ],
       [
-       10.0,
-       12.5,
+       10.2,
+       12.7,
        6.7,
        2.5,
        0.7
       ],
       [
        8.3,
-       9.4,
-       5.3,
-       2.0,
-       0.6
+       9.3,
+       5.2,
+       1.9,
+       0.5
       ],
       [
-       4.4,
-       4.9,
-       2.8,
+       4.3,
+       4.8,
+       2.7,
        1.0,
        0.3
       ],
       [
-       1.7,
-       1.9,
-       1.1,
+       1.6,
+       1.8,
+       1.0,
        0.4,
        0.1
       ]
@@ -12947,8 +12507,8 @@
       }
      ],
      "games": [
-      138,
-      138
+      139,
+      139
      ],
      "limited": []
     },
@@ -12966,29 +12526,29 @@
       53
      ],
      "proj": [
-      0.95,
-      1.62
+      0.94,
+      1.63
      ],
      "top": [
       [
        1,
        1,
-       12.4
+       12.3
       ],
       [
        0,
        1,
-       11.8
+       11.9
       ],
       [
        0,
        2,
-       10.0
+       10.2
       ],
       [
        1,
        2,
-       9.5
+       9.6
       ],
       [
        0,
@@ -12999,34 +12559,34 @@
      "grid": [
       [
        8.2,
-       11.8,
-       10.0,
-       5.4,
-       2.2
+       11.9,
+       10.2,
+       5.6,
+       2.3
       ],
       [
-       6.7,
-       12.4,
-       9.5,
+       6.6,
+       12.3,
+       9.6,
        5.2,
        2.1
       ],
       [
        3.4,
-       5.6,
+       5.5,
        4.5,
-       2.5,
+       2.4,
        1.0
       ],
       [
        1.1,
-       1.8,
+       1.7,
        1.4,
        0.8,
        0.3
       ],
       [
-       0.3,
+       0.2,
        0.4,
        0.3,
        0.2,
@@ -13044,12 +12604,10 @@
       }
      ],
      "games": [
-      138,
-      19
+      139,
+      20
      ],
-     "limited": [
-      "Wolves"
-     ]
+     "limited": []
     },
     {
      "id": "norwich-vs-charlton-20261229",
@@ -13060,29 +12618,29 @@
      "home_slug": "norwich",
      "away_slug": "charlton",
      "pct": [
-      57,
+      58,
       24,
-      19
+      18
      ],
      "proj": [
-      1.78,
-      0.93
+      1.8,
+      0.92
      ],
      "top": [
       [
        1,
        1,
-       11.6
+       11.5
       ],
       [
        1,
        0,
-       11.4
+       11.3
       ],
       [
        2,
        0,
-       10.6
+       10.7
       ],
       [
        2,
@@ -13092,40 +12650,40 @@
       [
        0,
        0,
-       7.3
+       7.2
       ]
      ],
      "grid": [
       [
-       7.3,
-       5.7,
-       2.9,
+       7.2,
+       5.5,
+       2.8,
        0.9,
        0.2
       ],
       [
-       11.4,
-       11.6,
-       5.1,
-       1.6,
+       11.3,
+       11.5,
+       5.0,
+       1.5,
        0.4
       ],
       [
-       10.6,
+       10.7,
        9.8,
        4.5,
        1.4,
        0.3
       ],
       [
-       6.3,
-       5.8,
+       6.4,
+       5.9,
        2.7,
        0.8,
        0.2
       ],
       [
-       2.8,
+       2.9,
        2.6,
        1.2,
        0.4,
@@ -13158,7 +12716,7 @@
      ],
      "games": [
       139,
-      65
+      66
      ],
      "limited": []
     },
@@ -13171,29 +12729,29 @@
      "home_slug": "burnley",
      "away_slug": "lincoln",
      "pct": [
-      63,
-      22,
-      15
+      61,
+      23,
+      16
      ],
      "proj": [
-      1.98,
-      0.86
+      1.91,
+      0.88
      ],
      "top": [
       [
+       1,
+       0,
+       11.2
+      ],
+      [
        2,
        0,
-       11.4
-      ],
-      [
-       1,
-       0,
-       11.0
+       11.2
       ],
       [
        1,
        1,
-       10.5
+       10.9
       ],
       [
        2,
@@ -13203,42 +12761,42 @@
       [
        3,
        0,
-       7.5
+       7.1
       ]
      ],
      "grid": [
       [
-       6.3,
-       4.5,
-       2.2,
-       0.6,
-       0.1
+       6.7,
+       4.9,
+       2.4,
+       0.7,
+       0.2
       ],
       [
-       11.0,
-       10.5,
-       4.3,
-       1.2,
+       11.2,
+       10.9,
+       4.6,
+       1.3,
        0.3
       ],
       [
-       11.4,
+       11.2,
        9.9,
-       4.3,
-       1.2,
+       4.4,
+       1.3,
        0.3
       ],
       [
-       7.5,
-       6.5,
+       7.1,
+       6.3,
        2.8,
        0.8,
        0.2
       ],
       [
-       3.7,
-       3.2,
-       1.4,
+       3.4,
+       3.0,
+       1.3,
        0.4,
        0.1
       ]
@@ -13254,12 +12812,10 @@
       }
      ],
      "games": [
-      65,
-      19
+      66,
+      20
      ],
-     "limited": [
-      "Lincoln"
-     ]
+     "limited": []
     },
     {
      "id": "middlesbrough-vs-bolton-20261229",
@@ -13270,12 +12826,12 @@
      "home_slug": "middlesbrough",
      "away_slug": "bolton",
      "pct": [
-      63,
+      62,
       20,
-      17
+      18
      ],
      "proj": [
-      2.34,
+      2.29,
       1.16
      ],
      "top": [
@@ -13287,57 +12843,57 @@
       [
        1,
        1,
-       8.6
+       8.8
       ],
       [
        2,
        0,
-       8.2
+       8.3
       ],
       [
        3,
        1,
-       7.5
+       7.4
       ],
       [
        1,
        0,
-       6.6
+       6.8
       ]
      ],
      "grid": [
       [
-       3.4,
-       3.1,
-       2.0,
+       3.6,
+       3.2,
+       2.1,
        0.8,
        0.2
       ],
       [
-       6.6,
-       8.6,
-       4.8,
-       1.8,
-       0.5
+       6.8,
+       8.8,
+       4.9,
+       1.9,
+       0.6
       ],
       [
-       8.2,
+       8.3,
        9.6,
        5.6,
        2.2,
        0.6
       ],
       [
-       6.4,
-       7.5,
-       4.4,
+       6.3,
+       7.4,
+       4.3,
        1.7,
        0.5
       ],
       [
-       3.8,
-       4.4,
-       2.6,
+       3.6,
+       4.2,
+       2.5,
        1.0,
        0.3
       ]
@@ -13353,12 +12909,10 @@
       }
      ],
      "games": [
-      138,
-      19
+      139,
+      20
      ],
-     "limited": [
-      "Bolton"
-     ]
+     "limited": []
     },
     {
      "id": "bristol-city-vs-stoke-20261229",
@@ -13374,7 +12928,7 @@
       32
      ],
      "proj": [
-      1.23,
+      1.22,
       1.1
      ],
      "top": [
@@ -13422,7 +12976,7 @@
       [
        7.3,
        8.1,
-       4.5,
+       4.4,
        1.6,
        0.5
       ],
@@ -13481,7 +13035,7 @@
      ],
      "games": [
       139,
-      138
+      139
      ],
      "limited": []
     },
@@ -13499,8 +13053,8 @@
       25
      ],
      "proj": [
-      1.44,
-      0.97
+      1.42,
+      0.98
      ],
      "top": [
       [
@@ -13511,7 +13065,7 @@
       [
        1,
        0,
-       12.3
+       12.2
       ],
       [
        0,
@@ -13521,7 +13075,7 @@
       [
        2,
        0,
-       9.3
+       9.1
       ],
       [
        2,
@@ -13532,36 +13086,36 @@
      "grid": [
       [
        9.6,
-       8.1,
-       4.3,
+       8.2,
+       4.4,
        1.4,
-       0.3
+       0.4
       ],
       [
-       12.3,
+       12.2,
        13.2,
-       6.1,
+       6.2,
        2.0,
        0.5
       ],
       [
-       9.3,
+       9.1,
        9.0,
        4.4,
        1.4,
-       0.3
+       0.4
       ],
       [
-       4.4,
+       4.3,
        4.3,
        2.1,
        0.7,
        0.2
       ],
       [
-       1.6,
        1.5,
-       0.8,
+       1.5,
+       0.7,
        0.2,
        0.1
       ]
@@ -13605,8 +13159,8 @@
       }
      ],
      "games": [
-      138,
-      111
+      139,
+      112
      ],
      "limited": []
     },
@@ -13619,13 +13173,13 @@
      "home_slug": "birmingham",
      "away_slug": "cardiff",
      "pct": [
-      61,
+      60,
       21,
-      18
+      19
      ],
      "proj": [
       2.12,
-      1.07
+      1.11
      ],
      "top": [
       [
@@ -13641,12 +13195,12 @@
       [
        2,
        0,
-       9.2
+       8.9
       ],
       [
        1,
        0,
-       8.3
+       7.9
       ],
       [
        3,
@@ -13656,38 +13210,38 @@
      ],
      "grid": [
       [
-       4.6,
-       4.0,
+       4.4,
+       3.9,
        2.4,
-       0.8,
-       0.2
+       0.9,
+       0.3
       ],
       [
-       8.3,
+       7.9,
        9.8,
-       5.0,
-       1.8,
-       0.5
-      ],
-      [
-       9.2,
-       9.9,
-       5.3,
+       5.2,
        1.9,
        0.5
       ],
       [
-       6.5,
+       8.9,
+       9.9,
+       5.5,
+       2.0,
+       0.6
+      ],
+      [
+       6.3,
        7.0,
-       3.7,
-       1.3,
+       3.9,
+       1.4,
        0.4
       ],
       [
-       3.4,
+       3.3,
        3.7,
-       2.0,
-       0.7,
+       2.1,
+       0.8,
        0.2
       ]
      ],
@@ -13716,8 +13270,8 @@
       }
      ],
      "games": [
-      92,
-      92
+      93,
+      93
      ],
      "limited": []
     },
@@ -13730,76 +13284,76 @@
      "home_slug": "southampton",
      "away_slug": "west-ham",
      "pct": [
-      51,
+      53,
       22,
-      27
+      25
      ],
      "proj": [
-      2.1,
-      1.49
+      2.11,
+      1.43
      ],
      "top": [
       [
        2,
        1,
-       9.1
+       9.2
       ],
       [
        1,
        1,
-       9.1
+       9.2
       ],
       [
        2,
        2,
-       6.8
-      ],
-      [
-       1,
-       2,
-       6.4
+       6.6
       ],
       [
        3,
        1,
-       6.4
+       6.5
+      ],
+      [
+       2,
+       0,
+       6.5
       ]
      ],
      "grid": [
       [
-       3.2,
+       3.4,
        3.7,
-       3.1,
-       1.5,
-       0.6
-      ],
-      [
-       5.4,
-       9.1,
-       6.4,
-       3.2,
-       1.2
-      ],
-      [
-       6.1,
-       9.1,
-       6.8,
-       3.3,
-       1.2
-      ],
-      [
-       4.3,
-       6.4,
-       4.7,
-       2.3,
-       0.9
-      ],
-      [
-       2.2,
-       3.3,
-       2.5,
-       1.2,
+       3.0,
+       1.4,
        0.5
+      ],
+      [
+       5.7,
+       9.2,
+       6.3,
+       3.0,
+       1.1
+      ],
+      [
+       6.5,
+       9.2,
+       6.6,
+       3.1,
+       1.1
+      ],
+      [
+       4.5,
+       6.5,
+       4.6,
+       2.2,
+       0.8
+      ],
+      [
+       2.4,
+       3.4,
+       2.4,
+       1.2,
+       0.4
       ]
      ],
      "new": [],
@@ -13813,19 +13367,17 @@
       }
      ],
      "games": [
-      92,
-      19
+      93,
+      20
      ],
-     "limited": [
-      "West Ham"
-     ]
+     "limited": []
     }
    ],
    "averages": {
-    "matches": 228,
-    "goals_pm": 2.85,
-    "home_win": 44,
-    "draw": 27,
+    "matches": 240,
+    "goals_pm": 2.84,
+    "home_win": 43,
+    "draw": 28,
     "away_win": 29
    }
   },
@@ -17528,10 +17080,10 @@
  },
  "record": {
   "all": {
-   "matches": 220,
-   "correct": 47.7,
-   "brier": 0.6219,
-   "base_brier": 0.6421
+   "matches": 232,
+   "correct": 46.6,
+   "brier": 0.6286,
+   "base_brier": 0.6457
   },
   "leagues": {
    "E0": {
@@ -17541,10 +17093,10 @@
     "base_brier": 0.6564
    },
    "E1": {
-    "matches": 96,
-    "correct": 46.9,
-    "brier": 0.6286,
-    "base_brier": 0.6316
+    "matches": 108,
+    "correct": 44.4,
+    "brier": 0.6423,
+    "base_brier": 0.6405
    },
    "D1": {
     "matches": 54,
@@ -17553,9 +17105,237 @@
     "base_brier": 0.6422
    }
   },
-  "pending": 118
+  "pending": 106
  },
  "played": [
+  {
+   "id": "southampton-vs-burnley-20261209",
+   "lg": "E1",
+   "home": "Southampton",
+   "away": "Burnley",
+   "utc": "2026-12-09T20:00:00Z",
+   "pct": [
+    58,
+    22,
+    20
+   ],
+   "proj": [
+    1.99,
+    1.09
+   ],
+   "hg": 1,
+   "ag": 1,
+   "called": false
+  },
+  {
+   "id": "preston-vs-portsmouth-20261209",
+   "lg": "E1",
+   "home": "Preston",
+   "away": "Portsmouth",
+   "utc": "2026-12-09T19:45:00Z",
+   "pct": [
+    39,
+    29,
+    32
+   ],
+   "proj": [
+    1.28,
+    1.12
+   ],
+   "hg": 0,
+   "ag": 1,
+   "called": false
+  },
+  {
+   "id": "lincoln-vs-stoke-20261209",
+   "lg": "E1",
+   "home": "Lincoln",
+   "away": "Stoke",
+   "utc": "2026-12-09T19:45:00Z",
+   "pct": [
+    28,
+    29,
+    43
+   ],
+   "proj": [
+    1.0,
+    1.3
+   ],
+   "hg": 2,
+   "ag": 0,
+   "called": false
+  },
+  {
+   "id": "derby-vs-bristol-city-20261209",
+   "lg": "E1",
+   "home": "Derby",
+   "away": "Bristol City",
+   "utc": "2026-12-09T19:45:00Z",
+   "pct": [
+    41,
+    28,
+    31
+   ],
+   "proj": [
+    1.37,
+    1.14
+   ],
+   "hg": 3,
+   "ag": 0,
+   "called": true
+  },
+  {
+   "id": "west-ham-vs-middlesbrough-20261208",
+   "lg": "E1",
+   "home": "West Ham",
+   "away": "Middlesbrough",
+   "utc": "2026-12-08T20:00:00Z",
+   "pct": [
+    47,
+    23,
+    30
+   ],
+   "proj": [
+    1.87,
+    1.45
+   ],
+   "hg": 0,
+   "ag": 2,
+   "called": false
+  },
+  {
+   "id": "birmingham-vs-watford-20261208",
+   "lg": "E1",
+   "home": "Birmingham",
+   "away": "Watford",
+   "utc": "2026-12-08T20:00:00Z",
+   "pct": [
+    58,
+    25,
+    17
+   ],
+   "proj": [
+    1.69,
+    0.82
+   ],
+   "hg": 3,
+   "ag": 3,
+   "called": false
+  },
+  {
+   "id": "blackburn-vs-norwich-20261208",
+   "lg": "E1",
+   "home": "Blackburn",
+   "away": "Norwich",
+   "utc": "2026-12-08T19:45:00Z",
+   "pct": [
+    35,
+    27,
+    38
+   ],
+   "proj": [
+    1.3,
+    1.37
+   ],
+   "hg": 2,
+   "ag": 2,
+   "called": false
+  },
+  {
+   "id": "west-brom-vs-cardiff-20261208",
+   "lg": "E1",
+   "home": "West Brom",
+   "away": "Cardiff",
+   "utc": "2026-12-08T19:45:00Z",
+   "pct": [
+    60,
+    22,
+    18
+   ],
+   "proj": [
+    1.97,
+    1.0
+   ],
+   "hg": 1,
+   "ag": 1,
+   "called": false
+  },
+  {
+   "id": "wrexham-vs-charlton-20261208",
+   "lg": "E1",
+   "home": "Wrexham",
+   "away": "Charlton",
+   "utc": "2026-12-08T19:45:00Z",
+   "pct": [
+    52,
+    27,
+    21
+   ],
+   "proj": [
+    1.56,
+    0.91
+   ],
+   "hg": 2,
+   "ag": 0,
+   "called": true
+  },
+  {
+   "id": "millwall-vs-sheffield-united-20261208",
+   "lg": "E1",
+   "home": "Millwall",
+   "away": "Sheffield United",
+   "utc": "2026-12-08T19:45:00Z",
+   "pct": [
+    39,
+    28,
+    33
+   ],
+   "proj": [
+    1.35,
+    1.21
+   ],
+   "hg": 2,
+   "ag": 2,
+   "called": false
+  },
+  {
+   "id": "swansea-vs-bolton-20261208",
+   "lg": "E1",
+   "home": "Swansea",
+   "away": "Bolton",
+   "utc": "2026-12-08T19:45:00Z",
+   "pct": [
+    55,
+    22,
+    23
+   ],
+   "proj": [
+    2.05,
+    1.29
+   ],
+   "hg": 1,
+   "ag": 2,
+   "called": false
+  },
+  {
+   "id": "qpr-vs-wolves-20261208",
+   "lg": "E1",
+   "home": "QPR",
+   "away": "Wolves",
+   "utc": "2026-12-08T19:45:00Z",
+   "pct": [
+    29,
+    27,
+    44
+   ],
+   "proj": [
+    1.2,
+    1.53
+   ],
+   "hg": 0,
+   "ag": 1,
+   "called": true
+  },
   {
    "id": "tottenham-vs-arsenal-20261206",
    "lg": "E0",
@@ -18467,235 +18247,7 @@
    "hg": 0,
    "ag": 2,
    "called": false
-  },
-  {
-   "id": "crystal-palace-vs-hull-20261129",
-   "lg": "E0",
-   "home": "Crystal Palace",
-   "away": "Hull",
-   "utc": "2026-11-29T14:05:00Z",
-   "pct": [
-    31,
-    29,
-    40
-   ],
-   "proj": [
-    1.08,
-    1.25
-   ],
-   "hg": 2,
-   "ag": 3,
-   "called": true
-  },
-  {
-   "id": "everton-vs-liverpool-20261129",
-   "lg": "E0",
-   "home": "Everton",
-   "away": "Liverpool",
-   "utc": "2026-11-29T12:00:00Z",
-   "pct": [
-    28,
-    27,
-    45
-   ],
-   "proj": [
-    1.12,
-    1.47
-   ],
-   "hg": 1,
-   "ag": 1,
-   "called": false
-  },
-  {
-   "id": "swansea-vs-cardiff-20261129",
-   "lg": "E1",
-   "home": "Swansea",
-   "away": "Cardiff",
-   "utc": "2026-11-29T12:00:00Z",
-   "pct": [
-    55,
-    23,
-    22
-   ],
-   "proj": [
-    1.91,
-    1.15
-   ],
-   "hg": 3,
-   "ag": 0,
-   "called": true
-  },
-  {
-   "id": "ipswich-vs-aston-villa-20261128",
-   "lg": "E0",
-   "home": "Ipswich",
-   "away": "Aston Villa",
-   "utc": "2026-11-28T17:30:00Z",
-   "pct": [
-    26,
-    23,
-    51
-   ],
-   "proj": [
-    1.34,
-    1.91
-   ],
-   "hg": 2,
-   "ag": 2,
-   "called": false
-  },
-  {
-   "id": "stuttgart-vs-ein-frankfurt-20261128",
-   "lg": "D1",
-   "home": "Stuttgart",
-   "away": "Ein Frankfurt",
-   "utc": "2026-11-28T17:30:00Z",
-   "pct": [
-    59,
-    20,
-    21
-   ],
-   "proj": [
-    2.35,
-    1.37
-   ],
-   "hg": 2,
-   "ag": 2,
-   "called": false
-  },
-  {
-   "id": "leeds-vs-coventry-20261128",
-   "lg": "E0",
-   "home": "Leeds",
-   "away": "Coventry",
-   "utc": "2026-11-28T15:00:00Z",
-   "pct": [
-    56,
-    24,
-    20
-   ],
-   "proj": [
-    1.87,
-    1.05
-   ],
-   "hg": 3,
-   "ag": 0,
-   "called": true
-  },
-  {
-   "id": "man-united-vs-brentford-20261128",
-   "lg": "E0",
-   "home": "Man United",
-   "away": "Brentford",
-   "utc": "2026-11-28T15:00:00Z",
-   "pct": [
-    39,
-    25,
-    36
-   ],
-   "proj": [
-    1.62,
-    1.54
-   ],
-   "hg": 0,
-   "ag": 4,
-   "called": false
-  },
-  {
-   "id": "wrexham-vs-portsmouth-20261128",
-   "lg": "E1",
-   "home": "Wrexham",
-   "away": "Portsmouth",
-   "utc": "2026-11-28T15:00:00Z",
-   "pct": [
-    48,
-    27,
-    25
-   ],
-   "proj": [
-    1.55,
-    1.07
-   ],
-   "hg": 1,
-   "ag": 0,
-   "called": true
-  },
-  {
-   "id": "qpr-vs-sheffield-united-20261128",
-   "lg": "E1",
-   "home": "QPR",
-   "away": "Sheffield United",
-   "utc": "2026-11-28T15:00:00Z",
-   "pct": [
-    38,
-    27,
-    35
-   ],
-   "proj": [
-    1.41,
-    1.34
-   ],
-   "hg": 1,
-   "ag": 1,
-   "called": false
-  },
-  {
-   "id": "millwall-vs-burnley-20261128",
-   "lg": "E1",
-   "home": "Millwall",
-   "away": "Burnley",
-   "utc": "2026-11-28T15:00:00Z",
-   "pct": [
-    42,
-    27,
-    31
-   ],
-   "proj": [
-    1.46,
-    1.2
-   ],
-   "hg": 0,
-   "ag": 1,
-   "called": false
-  },
-  {
-   "id": "birmingham-vs-bolton-20261128",
-   "lg": "E1",
-   "home": "Birmingham",
-   "away": "Bolton",
-   "utc": "2026-11-28T15:00:00Z",
-   "pct": [
-    63,
-    21,
-    16
-   ],
-   "proj": [
-    2.1,
-    0.95
-   ],
-   "hg": 2,
-   "ag": 4,
-   "called": false
-  },
-  {
-   "id": "derby-vs-watford-20261128",
-   "lg": "E1",
-   "home": "Derby",
-   "away": "Watford",
-   "utc": "2026-11-28T15:00:00Z",
-   "pct": [
-    46,
-    28,
-    26
-   ],
-   "proj": [
-    1.46,
-    1.02
-   ],
-   "hg": 0,
-   "ag": 0,
-   "called": false
   }
  ],
- "generated_at": "2026-12-09 11:35 UTC"
+ "generated_at": "2026-12-10 03:14 UTC"
 }
