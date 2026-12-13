@@ -8928,5 +8928,51 @@
   ],
   "logged": "2026-12-12 09:42",
   "result": null
+ },
+ "chelsea-vs-newcastle-20270103": {
+  "id": "chelsea-vs-newcastle-20270103",
+  "lg": "E0",
+  "home": "Chelsea",
+  "away": "Newcastle",
+  "utc": "2027-01-03T14:00:00Z",
+  "pct": [
+   48,
+   23,
+   29
+  ],
+  "proj": [
+   1.89,
+   1.42
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-13 04:34",
+  "result": null
+ },
+ "man-city-vs-tottenham-20270103": {
+  "id": "man-city-vs-tottenham-20270103",
+  "lg": "E0",
+  "home": "Man City",
+  "away": "Tottenham",
+  "utc": "2027-01-03T16:30:00Z",
+  "pct": [
+   65,
+   20,
+   15
+  ],
+  "proj": [
+   2.14,
+   0.92
+  ],
+  "base": [
+   0.427,
+   0.258,
+   0.315
+  ],
+  "logged": "2026-12-13 04:34",
+  "result": null
  }
 }
