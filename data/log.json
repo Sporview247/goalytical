@@ -9182,5 +9182,97 @@
   ],
   "logged": "2026-12-15 14:01",
   "result": null
+ },
+ "fulham-vs-tottenham-20270106": {
+  "id": "fulham-vs-tottenham-20270106",
+  "lg": "E0",
+  "home": "Fulham",
+  "away": "Tottenham",
+  "utc": "2027-01-06T19:30:00Z",
+  "pct": [
+   41,
+   28,
+   31
+  ],
+  "proj": [
+   1.33,
+   1.13
+  ],
+  "base": [
+   0.425,
+   0.259,
+   0.316
+  ],
+  "logged": "2026-12-16 08:39",
+  "result": null
+ },
+ "crystal-palace-vs-chelsea-20270106": {
+  "id": "crystal-palace-vs-chelsea-20270106",
+  "lg": "E0",
+  "home": "Crystal Palace",
+  "away": "Chelsea",
+  "utc": "2027-01-06T19:30:00Z",
+  "pct": [
+   31,
+   23,
+   46
+  ],
+  "proj": [
+   1.48,
+   1.84
+  ],
+  "base": [
+   0.425,
+   0.259,
+   0.316
+  ],
+  "logged": "2026-12-16 08:39",
+  "result": null
+ },
+ "ipswich-vs-coventry-20270106": {
+  "id": "ipswich-vs-coventry-20270106",
+  "lg": "E0",
+  "home": "Ipswich",
+  "away": "Coventry",
+  "utc": "2027-01-06T19:30:00Z",
+  "pct": [
+   44,
+   24,
+   32
+  ],
+  "proj": [
+   1.83,
+   1.54
+  ],
+  "base": [
+   0.425,
+   0.259,
+   0.316
+  ],
+  "logged": "2026-12-16 08:39",
+  "result": null
+ },
+ "leeds-vs-man-city-20270106": {
+  "id": "leeds-vs-man-city-20270106",
+  "lg": "E0",
+  "home": "Leeds",
+  "away": "Man City",
+  "utc": "2027-01-06T20:15:00Z",
+  "pct": [
+   28,
+   27,
+   45
+  ],
+  "proj": [
+   1.11,
+   1.47
+  ],
+  "base": [
+   0.425,
+   0.259,
+   0.316
+  ],
+  "logged": "2026-12-16 08:39",
+  "result": null
  }
 }
