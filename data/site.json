@@ -7250,6 +7250,131 @@
       113
      ],
      "limited": []
+    },
+    {
+     "id": "man-united-vs-newcastle-20270107",
+     "utc": "2027-01-07T20:00:00Z",
+     "matchday": 20,
+     "home": "Man United",
+     "away": "Newcastle",
+     "home_slug": "man-united",
+     "away_slug": "newcastle",
+     "pct": [
+      40,
+      24,
+      36
+     ],
+     "proj": [
+      1.64,
+      1.55
+     ],
+     "top": [
+      [
+       1,
+       1,
+       11.0
+      ],
+      [
+       2,
+       1,
+       8.6
+      ],
+      [
+       1,
+       2,
+       8.1
+      ],
+      [
+       2,
+       2,
+       6.7
+      ],
+      [
+       1,
+       0,
+       6.2
+      ]
+     ],
+     "grid": [
+      [
+       4.6,
+       5.9,
+       5.0,
+       2.6,
+       1.0
+      ],
+      [
+       6.2,
+       11.0,
+       8.1,
+       4.2,
+       1.6
+      ],
+      [
+       5.5,
+       8.6,
+       6.7,
+       3.5,
+       1.3
+      ],
+      [
+       3.0,
+       4.7,
+       3.6,
+       1.9,
+       0.7
+      ],
+      [
+       1.2,
+       1.9,
+       1.5,
+       0.8,
+       0.3
+      ]
+     ],
+     "new": [],
+     "h2h": [
+      {
+       "date": "2026-12-02",
+       "home": "Newcastle",
+       "away": "Man United",
+       "hg": 2,
+       "ag": 1
+      },
+      {
+       "date": "2026-03-04",
+       "home": "Newcastle",
+       "away": "Man United",
+       "hg": 2,
+       "ag": 1
+      },
+      {
+       "date": "2025-12-26",
+       "home": "Man United",
+       "away": "Newcastle",
+       "hg": 1,
+       "ag": 0
+      },
+      {
+       "date": "2025-04-13",
+       "home": "Newcastle",
+       "away": "Man United",
+       "hg": 4,
+       "ag": 1
+      },
+      {
+       "date": "2024-12-30",
+       "home": "Man United",
+       "away": "Newcastle",
+       "hg": 0,
+       "ag": 2
+      }
+     ],
+     "games": [
+      113,
+      113
+     ],
+     "limited": []
     }
    ],
    "averages": {
@@ -13174,8 +13299,105 @@
      "limited": []
     },
     {
+     "id": "millwall-vs-wolves-20270101",
+     "utc": "2027-01-01T12:30:00Z",
+     "matchday": 25,
+     "home": "Millwall",
+     "away": "Wolves",
+     "home_slug": "millwall",
+     "away_slug": "wolves",
+     "pct": [
+      31,
+      28,
+      41
+     ],
+     "proj": [
+      1.15,
+      1.36
+     ],
+     "top": [
+      [
+       1,
+       1,
+       13.3
+      ],
+      [
+       0,
+       1,
+       10.4
+      ],
+      [
+       0,
+       0,
+       8.7
+      ],
+      [
+       1,
+       0,
+       8.7
+      ],
+      [
+       1,
+       2,
+       8.7
+      ]
+     ],
+     "grid": [
+      [
+       8.7,
+       10.4,
+       7.5,
+       3.4,
+       1.2
+      ],
+      [
+       8.7,
+       13.3,
+       8.7,
+       3.9,
+       1.3
+      ],
+      [
+       5.4,
+       7.3,
+       5.0,
+       2.3,
+       0.8
+      ],
+      [
+       2.1,
+       2.8,
+       1.9,
+       0.9,
+       0.3
+      ],
+      [
+       0.6,
+       0.8,
+       0.5,
+       0.2,
+       0.1
+      ]
+     ],
+     "new": [],
+     "h2h": [
+      {
+       "date": "2026-12-12",
+       "home": "Wolves",
+       "away": "Millwall",
+       "hg": 1,
+       "ag": 1
+      }
+     ],
+     "games": [
+      139,
+      21
+     ],
+     "limited": []
+    },
+    {
      "id": "middlesbrough-vs-preston-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Middlesbrough",
      "away": "Preston",
@@ -13300,7 +13522,7 @@
     },
     {
      "id": "southampton-vs-cardiff-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Southampton",
      "away": "Cardiff",
@@ -13411,7 +13633,7 @@
     },
     {
      "id": "watford-vs-qpr-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Watford",
      "away": "QPR",
@@ -13535,119 +13757,8 @@
      "limited": []
     },
     {
-     "id": "burnley-vs-sheffield-united-20270101",
-     "utc": "2027-01-01T12:00:00Z",
-     "matchday": 25,
-     "home": "Burnley",
-     "away": "Sheffield United",
-     "home_slug": "burnley",
-     "away_slug": "sheffield-united",
-     "pct": [
-      39,
-      27,
-      34
-     ],
-     "proj": [
-      1.41,
-      1.29
-     ],
-     "top": [
-      [
-       1,
-       1,
-       12.9
-      ],
-      [
-       1,
-       0,
-       8.9
-      ],
-      [
-       2,
-       1,
-       8.6
-      ],
-      [
-       0,
-       1,
-       8.1
-      ],
-      [
-       1,
-       2,
-       7.9
-      ]
-     ],
-     "grid": [
-      [
-       7.4,
-       8.1,
-       5.6,
-       2.4,
-       0.8
-      ],
-      [
-       8.9,
-       12.9,
-       7.9,
-       3.4,
-       1.1
-      ],
-      [
-       6.7,
-       8.6,
-       5.5,
-       2.4,
-       0.8
-      ],
-      [
-       3.1,
-       4.0,
-       2.6,
-       1.1,
-       0.4
-      ],
-      [
-       1.1,
-       1.4,
-       0.9,
-       0.4,
-       0.1
-      ]
-     ],
-     "new": [],
-     "h2h": [
-      {
-       "date": "2026-12-12",
-       "home": "Sheffield United",
-       "away": "Burnley",
-       "hg": 3,
-       "ag": 0
-      },
-      {
-       "date": "2025-04-21",
-       "home": "Burnley",
-       "away": "Sheffield United",
-       "hg": 2,
-       "ag": 1
-      },
-      {
-       "date": "2024-12-26",
-       "home": "Sheffield United",
-       "away": "Burnley",
-       "hg": 0,
-       "ag": 2
-      }
-     ],
-     "games": [
-      67,
-      113
-     ],
-     "limited": []
-    },
-    {
      "id": "derby-vs-blackburn-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Derby",
      "away": "Blackburn",
@@ -13772,7 +13883,7 @@
     },
     {
      "id": "birmingham-vs-portsmouth-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Birmingham",
      "away": "Portsmouth",
@@ -13883,7 +13994,7 @@
     },
     {
      "id": "west-brom-vs-stoke-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "West Brom",
      "away": "Stoke",
@@ -14008,7 +14119,7 @@
     },
     {
      "id": "norwich-vs-lincoln-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Norwich",
      "away": "Lincoln",
@@ -14105,7 +14216,7 @@
     },
     {
      "id": "swansea-vs-charlton-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Swansea",
      "away": "Charlton",
@@ -14216,7 +14327,7 @@
     },
     {
      "id": "wrexham-vs-bolton-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Wrexham",
      "away": "Bolton",
@@ -14312,105 +14423,8 @@
      "limited": []
     },
     {
-     "id": "millwall-vs-wolves-20270101",
-     "utc": "2027-01-01T12:00:00Z",
-     "matchday": 25,
-     "home": "Millwall",
-     "away": "Wolves",
-     "home_slug": "millwall",
-     "away_slug": "wolves",
-     "pct": [
-      31,
-      28,
-      41
-     ],
-     "proj": [
-      1.15,
-      1.36
-     ],
-     "top": [
-      [
-       1,
-       1,
-       13.3
-      ],
-      [
-       0,
-       1,
-       10.4
-      ],
-      [
-       0,
-       0,
-       8.7
-      ],
-      [
-       1,
-       0,
-       8.7
-      ],
-      [
-       1,
-       2,
-       8.7
-      ]
-     ],
-     "grid": [
-      [
-       8.7,
-       10.4,
-       7.5,
-       3.4,
-       1.2
-      ],
-      [
-       8.7,
-       13.3,
-       8.7,
-       3.9,
-       1.3
-      ],
-      [
-       5.4,
-       7.3,
-       5.0,
-       2.3,
-       0.8
-      ],
-      [
-       2.1,
-       2.8,
-       1.9,
-       0.9,
-       0.3
-      ],
-      [
-       0.6,
-       0.8,
-       0.5,
-       0.2,
-       0.1
-      ]
-     ],
-     "new": [],
-     "h2h": [
-      {
-       "date": "2026-12-12",
-       "home": "Wolves",
-       "away": "Millwall",
-       "hg": 1,
-       "ag": 1
-      }
-     ],
-     "games": [
-      139,
-      21
-     ],
-     "limited": []
-    },
-    {
      "id": "bristol-city-vs-west-ham-20270101",
-     "utc": "2027-01-01T12:00:00Z",
+     "utc": "2027-01-01T15:00:00Z",
      "matchday": 25,
      "home": "Bristol City",
      "away": "West Ham",
@@ -14502,6 +14516,117 @@
      "games": [
       139,
       21
+     ],
+     "limited": []
+    },
+    {
+     "id": "burnley-vs-sheffield-united-20270101",
+     "utc": "2027-01-01T17:30:00Z",
+     "matchday": 25,
+     "home": "Burnley",
+     "away": "Sheffield United",
+     "home_slug": "burnley",
+     "away_slug": "sheffield-united",
+     "pct": [
+      39,
+      27,
+      34
+     ],
+     "proj": [
+      1.41,
+      1.29
+     ],
+     "top": [
+      [
+       1,
+       1,
+       12.9
+      ],
+      [
+       1,
+       0,
+       8.9
+      ],
+      [
+       2,
+       1,
+       8.6
+      ],
+      [
+       0,
+       1,
+       8.1
+      ],
+      [
+       1,
+       2,
+       7.9
+      ]
+     ],
+     "grid": [
+      [
+       7.4,
+       8.1,
+       5.6,
+       2.4,
+       0.8
+      ],
+      [
+       8.9,
+       12.9,
+       7.9,
+       3.4,
+       1.1
+      ],
+      [
+       6.7,
+       8.6,
+       5.5,
+       2.4,
+       0.8
+      ],
+      [
+       3.1,
+       4.0,
+       2.6,
+       1.1,
+       0.4
+      ],
+      [
+       1.1,
+       1.4,
+       0.9,
+       0.4,
+       0.1
+      ]
+     ],
+     "new": [],
+     "h2h": [
+      {
+       "date": "2026-12-12",
+       "home": "Sheffield United",
+       "away": "Burnley",
+       "hg": 3,
+       "ag": 0
+      },
+      {
+       "date": "2025-04-21",
+       "home": "Burnley",
+       "away": "Sheffield United",
+       "hg": 2,
+       "ag": 1
+      },
+      {
+       "date": "2024-12-26",
+       "home": "Sheffield United",
+       "away": "Burnley",
+       "hg": 0,
+       "ag": 2
+      }
+     ],
+     "games": [
+      67,
+      113
      ],
      "limited": []
     }
@@ -17187,7 +17312,7 @@
     "base_brier": 0.6402
    }
   },
-  "pending": 106
+  "pending": 107
  },
  "played": [
   {
@@ -18331,5 +18456,5 @@
    "called": true
   }
  ],
- "generated_at": "2026-12-16 08:40 UTC"
+ "generated_at": "2026-12-17 06:00 UTC"
 }

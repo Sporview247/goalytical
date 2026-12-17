@@ -9274,5 +9274,28 @@
   ],
   "logged": "2026-12-16 08:39",
   "result": null
+ },
+ "man-united-vs-newcastle-20270107": {
+  "id": "man-united-vs-newcastle-20270107",
+  "lg": "E0",
+  "home": "Man United",
+  "away": "Newcastle",
+  "utc": "2027-01-07T20:00:00Z",
+  "pct": [
+   40,
+   24,
+   36
+  ],
+  "proj": [
+   1.64,
+   1.55
+  ],
+  "base": [
+   0.425,
+   0.259,
+   0.316
+  ],
+  "logged": "2026-12-17 06:00",
+  "result": null
  }
 }
