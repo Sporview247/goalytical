@@ -9320,5 +9320,143 @@
   ],
   "logged": "2026-12-18 05:30",
   "result": null
+ },
+ "stuttgart-vs-augsburg-20270109": {
+  "id": "stuttgart-vs-augsburg-20270109",
+  "lg": "D1",
+  "home": "Stuttgart",
+  "away": "Augsburg",
+  "utc": "2027-01-09T14:30:00Z",
+  "pct": [
+   57,
+   21,
+   22
+  ],
+  "proj": [
+   2.23,
+   1.32
+  ],
+  "base": [
+   0.421,
+   0.253,
+   0.326
+  ],
+  "logged": "2026-12-19 05:22",
+  "result": null
+ },
+ "fc-koln-vs-freiburg-20270109": {
+  "id": "fc-koln-vs-freiburg-20270109",
+  "lg": "D1",
+  "home": "FC Koln",
+  "away": "Freiburg",
+  "utc": "2027-01-09T14:30:00Z",
+  "pct": [
+   37,
+   26,
+   37
+  ],
+  "proj": [
+   1.46,
+   1.47
+  ],
+  "base": [
+   0.421,
+   0.253,
+   0.326
+  ],
+  "logged": "2026-12-19 05:22",
+  "result": null
+ },
+ "ein-frankfurt-vs-schalke-04-20270109": {
+  "id": "ein-frankfurt-vs-schalke-04-20270109",
+  "lg": "D1",
+  "home": "Ein Frankfurt",
+  "away": "Schalke 04",
+  "utc": "2027-01-09T14:30:00Z",
+  "pct": [
+   60,
+   23,
+   17
+  ],
+  "proj": [
+   1.9,
+   0.93
+  ],
+  "base": [
+   0.421,
+   0.253,
+   0.326
+  ],
+  "logged": "2026-12-19 05:22",
+  "result": null
+ },
+ "hoffenheim-vs-elversberg-20270109": {
+  "id": "hoffenheim-vs-elversberg-20270109",
+  "lg": "D1",
+  "home": "Hoffenheim",
+  "away": "Elversberg",
+  "utc": "2027-01-09T14:30:00Z",
+  "pct": [
+   46,
+   21,
+   33
+  ],
+  "proj": [
+   2.24,
+   1.9
+  ],
+  "base": [
+   0.421,
+   0.253,
+   0.326
+  ],
+  "logged": "2026-12-19 05:22",
+  "result": null
+ },
+ "paderborn-vs-rb-leipzig-20270109": {
+  "id": "paderborn-vs-rb-leipzig-20270109",
+  "lg": "D1",
+  "home": "Paderborn",
+  "away": "RB Leipzig",
+  "utc": "2027-01-09T14:30:00Z",
+  "pct": [
+   32,
+   24,
+   44
+  ],
+  "proj": [
+   1.48,
+   1.75
+  ],
+  "base": [
+   0.421,
+   0.253,
+   0.326
+  ],
+  "logged": "2026-12-19 05:22",
+  "result": null
+ },
+ "m-gladbach-vs-bayern-munich-20270109": {
+  "id": "m-gladbach-vs-bayern-munich-20270109",
+  "lg": "D1",
+  "home": "M'gladbach",
+  "away": "Bayern Munich",
+  "utc": "2027-01-09T17:30:00Z",
+  "pct": [
+   12,
+   15,
+   73
+  ],
+  "proj": [
+   1.13,
+   2.87
+  ],
+  "base": [
+   0.421,
+   0.253,
+   0.326
+  ],
+  "logged": "2026-12-19 05:22",
+  "result": null
  }
 }
