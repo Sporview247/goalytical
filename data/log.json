@@ -9458,5 +9458,51 @@
   ],
   "logged": "2026-12-19 05:22",
   "result": null
+ },
+ "werder-bremen-vs-union-berlin-20270110": {
+  "id": "werder-bremen-vs-union-berlin-20270110",
+  "lg": "D1",
+  "home": "Werder Bremen",
+  "away": "Union Berlin",
+  "utc": "2027-01-10T14:30:00Z",
+  "pct": [
+   54,
+   24,
+   22
+  ],
+  "proj": [
+   1.78,
+   1.05
+  ],
+  "base": [
+   0.421,
+   0.253,
+   0.326
+  ],
+  "logged": "2026-12-20 05:11",
+  "result": null
+ },
+ "hamburg-vs-leverkusen-20270110": {
+  "id": "hamburg-vs-leverkusen-20270110",
+  "lg": "D1",
+  "home": "Hamburg",
+  "away": "Leverkusen",
+  "utc": "2027-01-10T16:30:00Z",
+  "pct": [
+   20,
+   22,
+   58
+  ],
+  "proj": [
+   1.12,
+   2.03
+  ],
+  "base": [
+   0.421,
+   0.253,
+   0.326
+  ],
+  "logged": "2026-12-20 05:11",
+  "result": null
  }
 }
