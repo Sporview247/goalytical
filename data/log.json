@@ -9689,5 +9689,97 @@
   ],
   "logged": "2026-12-22 00:44",
   "result": null
+ },
+ "elversberg-vs-ein-frankfurt-20270113": {
+  "id": "elversberg-vs-ein-frankfurt-20270113",
+  "lg": "D1",
+  "home": "Elversberg",
+  "away": "Ein Frankfurt",
+  "utc": "2027-01-13T17:30:00Z",
+  "pct": [
+   50,
+   20,
+   30
+  ],
+  "proj": [
+   2.33,
+   1.8
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2026-12-23 06:09",
+  "result": null
+ },
+ "freiburg-vs-hamburg-20270113": {
+  "id": "freiburg-vs-hamburg-20270113",
+  "lg": "D1",
+  "home": "Freiburg",
+  "away": "Hamburg",
+  "utc": "2027-01-13T19:30:00Z",
+  "pct": [
+   59,
+   23,
+   18
+  ],
+  "proj": [
+   1.93,
+   0.96
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2026-12-23 06:09",
+  "result": null
+ },
+ "union-berlin-vs-paderborn-20270113": {
+  "id": "union-berlin-vs-paderborn-20270113",
+  "lg": "D1",
+  "home": "Union Berlin",
+  "away": "Paderborn",
+  "utc": "2027-01-13T19:30:00Z",
+  "pct": [
+   33,
+   27,
+   40
+  ],
+  "proj": [
+   1.29,
+   1.46
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2026-12-23 06:09",
+  "result": null
+ },
+ "bayern-munich-vs-leverkusen-20270113": {
+  "id": "bayern-munich-vs-leverkusen-20270113",
+  "lg": "D1",
+  "home": "Bayern Munich",
+  "away": "Leverkusen",
+  "utc": "2027-01-13T19:30:00Z",
+  "pct": [
+   65,
+   18,
+   17
+  ],
+  "proj": [
+   2.65,
+   1.35
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2026-12-23 06:09",
+  "result": null
  }
 }
