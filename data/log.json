@@ -9781,5 +9781,28 @@
   ],
   "logged": "2026-12-23 06:09",
   "result": null
+ },
+ "schalke-04-vs-werder-bremen-20270114": {
+  "id": "schalke-04-vs-werder-bremen-20270114",
+  "lg": "D1",
+  "home": "Schalke 04",
+  "away": "Werder Bremen",
+  "utc": "2027-01-14T19:30:00Z",
+  "pct": [
+   33,
+   29,
+   38
+  ],
+  "proj": [
+   1.15,
+   1.23
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2026-12-24 06:16",
+  "result": null
  }
 }
