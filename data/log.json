@@ -9804,5 +9804,51 @@
   ],
   "logged": "2026-12-24 06:16",
   "result": null
+ },
+ "west-ham-vs-swansea-20270115": {
+  "id": "west-ham-vs-swansea-20270115",
+  "lg": "E1",
+  "home": "West Ham",
+  "away": "Swansea",
+  "utc": "2027-01-15T20:00:00Z",
+  "pct": [
+   57,
+   22,
+   21
+  ],
+  "proj": [
+   2.0,
+   1.15
+  ],
+  "base": [
+   0.437,
+   0.267,
+   0.296
+  ],
+  "logged": "2026-12-25 06:16",
+  "result": null
+ },
+ "stuttgart-vs-mainz-20270115": {
+  "id": "stuttgart-vs-mainz-20270115",
+  "lg": "D1",
+  "home": "Stuttgart",
+  "away": "Mainz",
+  "utc": "2027-01-15T19:30:00Z",
+  "pct": [
+   56,
+   21,
+   23
+  ],
+  "proj": [
+   2.15,
+   1.32
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2026-12-25 06:16",
+  "result": null
  }
 }
