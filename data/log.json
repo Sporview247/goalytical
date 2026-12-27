@@ -10379,5 +10379,120 @@
   ],
   "logged": "2026-12-26 06:03",
   "result": null
+ },
+ "bournemouth-vs-ipswich-20270117": {
+  "id": "bournemouth-vs-ipswich-20270117",
+  "lg": "E0",
+  "home": "Bournemouth",
+  "away": "Ipswich",
+  "utc": "2027-01-17T14:00:00Z",
+  "pct": [
+   68,
+   19,
+   13
+  ],
+  "proj": [
+   2.34,
+   0.96
+  ],
+  "base": [
+   0.426,
+   0.259,
+   0.315
+  ],
+  "logged": "2026-12-27 05:54",
+  "result": null
+ },
+ "tottenham-vs-leeds-20270117": {
+  "id": "tottenham-vs-leeds-20270117",
+  "lg": "E0",
+  "home": "Tottenham",
+  "away": "Leeds",
+  "utc": "2027-01-17T16:30:00Z",
+  "pct": [
+   33,
+   29,
+   38
+  ],
+  "proj": [
+   1.15,
+   1.23
+  ],
+  "base": [
+   0.426,
+   0.259,
+   0.315
+  ],
+  "logged": "2026-12-27 05:54",
+  "result": null
+ },
+ "charlton-vs-watford-20270117": {
+  "id": "charlton-vs-watford-20270117",
+  "lg": "E1",
+  "home": "Charlton",
+  "away": "Watford",
+  "utc": "2027-01-17T12:00:00Z",
+  "pct": [
+   42,
+   30,
+   28
+  ],
+  "proj": [
+   1.28,
+   0.98
+  ],
+  "base": [
+   0.437,
+   0.267,
+   0.296
+  ],
+  "logged": "2026-12-27 05:54",
+  "result": null
+ },
+ "werder-bremen-vs-elversberg-20270117": {
+  "id": "werder-bremen-vs-elversberg-20270117",
+  "lg": "D1",
+  "home": "Werder Bremen",
+  "away": "Elversberg",
+  "utc": "2027-01-17T14:30:00Z",
+  "pct": [
+   42,
+   23,
+   35
+  ],
+  "proj": [
+   1.88,
+   1.71
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2026-12-27 05:54",
+  "result": null
+ },
+ "leverkusen-vs-schalke-04-20270117": {
+  "id": "leverkusen-vs-schalke-04-20270117",
+  "lg": "D1",
+  "home": "Leverkusen",
+  "away": "Schalke 04",
+  "utc": "2027-01-17T16:30:00Z",
+  "pct": [
+   72,
+   18,
+   10
+  ],
+  "proj": [
+   2.33,
+   0.75
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2026-12-27 05:54",
+  "result": null
  }
 }
