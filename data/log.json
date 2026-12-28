@@ -10494,5 +10494,28 @@
   ],
   "logged": "2026-12-27 05:54",
   "result": null
+ },
+ "brentford-vs-brighton-20270118": {
+  "id": "brentford-vs-brighton-20270118",
+  "lg": "E0",
+  "home": "Brentford",
+  "away": "Brighton",
+  "utc": "2027-01-18T20:00:00Z",
+  "pct": [
+   39,
+   27,
+   34
+  ],
+  "proj": [
+   1.44,
+   1.34
+  ],
+  "base": [
+   0.426,
+   0.259,
+   0.315
+  ],
+  "logged": "2026-12-28 06:49",
+  "result": null
  }
 }
