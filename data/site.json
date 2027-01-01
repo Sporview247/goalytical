@@ -9877,6 +9877,131 @@
       139
      ],
      "limited": []
+    },
+    {
+     "id": "preston-vs-stoke-20270122",
+     "utc": "2027-01-22T20:00:00Z",
+     "matchday": 27,
+     "home": "Preston",
+     "away": "Stoke",
+     "home_slug": "preston",
+     "away_slug": "stoke",
+     "pct": [
+      37,
+      29,
+      34
+     ],
+     "proj": [
+      1.23,
+      1.17
+     ],
+     "top": [
+      [
+       1,
+       1,
+       13.7
+      ],
+      [
+       1,
+       0,
+       10.5
+      ],
+      [
+       0,
+       1,
+       9.9
+      ],
+      [
+       0,
+       0,
+       9.7
+      ],
+      [
+       2,
+       1,
+       8.0
+      ]
+     ],
+     "grid": [
+      [
+       9.7,
+       9.9,
+       6.2,
+       2.4,
+       0.7
+      ],
+      [
+       10.5,
+       13.7,
+       7.7,
+       3.0,
+       0.9
+      ],
+      [
+       6.8,
+       8.0,
+       4.7,
+       1.8,
+       0.5
+      ],
+      [
+       2.8,
+       3.3,
+       1.9,
+       0.8,
+       0.2
+      ],
+      [
+       0.9,
+       1.0,
+       0.6,
+       0.2,
+       0.1
+      ]
+     ],
+     "new": [],
+     "h2h": [
+      {
+       "date": "2026-10-31",
+       "home": "Stoke",
+       "away": "Preston",
+       "hg": 2,
+       "ag": 0
+      },
+      {
+       "date": "2026-03-20",
+       "home": "Preston",
+       "away": "Stoke",
+       "hg": 3,
+       "ag": 1
+      },
+      {
+       "date": "2025-12-26",
+       "home": "Stoke",
+       "away": "Preston",
+       "hg": 0,
+       "ag": 0
+      },
+      {
+       "date": "2025-04-05",
+       "home": "Preston",
+       "away": "Stoke",
+       "hg": 1,
+       "ag": 1
+      },
+      {
+       "date": "2024-11-26",
+       "home": "Stoke",
+       "away": "Preston",
+       "hg": 0,
+       "ag": 0
+      }
+     ],
+     "games": [
+      139,
+      139
+     ],
+     "limited": []
     }
    ],
    "averages": {
@@ -14397,6 +14522,131 @@
      "limited": [
       "Schalke 04"
      ]
+    },
+    {
+     "id": "werder-bremen-vs-freiburg-20270122",
+     "utc": "2027-01-22T19:30:00Z",
+     "matchday": 18,
+     "home": "Werder Bremen",
+     "away": "Freiburg",
+     "home_slug": "werder-bremen",
+     "away_slug": "freiburg",
+     "pct": [
+      36,
+      26,
+      38
+     ],
+     "proj": [
+      1.44,
+      1.47
+     ],
+     "top": [
+      [
+       1,
+       1,
+       12.1
+      ],
+      [
+       1,
+       2,
+       8.5
+      ],
+      [
+       2,
+       1,
+       8.3
+      ],
+      [
+       0,
+       1,
+       7.4
+      ],
+      [
+       1,
+       0,
+       7.2
+      ]
+     ],
+     "grid": [
+      [
+       6.0,
+       7.4,
+       5.9,
+       2.9,
+       1.1
+      ],
+      [
+       7.2,
+       12.1,
+       8.5,
+       4.2,
+       1.5
+      ],
+      [
+       5.6,
+       8.3,
+       6.1,
+       3.0,
+       1.1
+      ],
+      [
+       2.7,
+       4.0,
+       2.9,
+       1.4,
+       0.5
+      ],
+      [
+       1.0,
+       1.4,
+       1.1,
+       0.5,
+       0.2
+      ]
+     ],
+     "new": [],
+     "h2h": [
+      {
+       "date": "2026-08-30",
+       "home": "Freiburg",
+       "away": "Werder Bremen",
+       "hg": 4,
+       "ag": 1
+      },
+      {
+       "date": "2026-02-07",
+       "home": "Freiburg",
+       "away": "Werder Bremen",
+       "hg": 1,
+       "ag": 0
+      },
+      {
+       "date": "2025-09-20",
+       "home": "Werder Bremen",
+       "away": "Freiburg",
+       "hg": 0,
+       "ag": 3
+      },
+      {
+       "date": "2025-02-21",
+       "home": "Freiburg",
+       "away": "Werder Bremen",
+       "hg": 5,
+       "ag": 0
+      },
+      {
+       "date": "2024-10-05",
+       "home": "Werder Bremen",
+       "away": "Freiburg",
+       "hg": 0,
+       "ag": 1
+      }
+     ],
+     "games": [
+      101,
+      102
+     ],
+     "limited": []
     }
    ],
    "averages": {
@@ -14536,7 +14786,7 @@
     "base_brier": 0.6353
    }
   },
-  "pending": 81
+  "pending": 83
  },
  "played": [
   {
@@ -15680,5 +15930,5 @@
    "called": false
   }
  ],
- "generated_at": "2026-12-31 19:56 UTC"
+ "generated_at": "2027-01-01 07:05 UTC"
 }

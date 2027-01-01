@@ -10649,5 +10649,51 @@
   ],
   "logged": "2026-12-29 07:17",
   "result": null
+ },
+ "preston-vs-stoke-20270122": {
+  "id": "preston-vs-stoke-20270122",
+  "lg": "E1",
+  "home": "Preston",
+  "away": "Stoke",
+  "utc": "2027-01-22T20:00:00Z",
+  "pct": [
+   37,
+   29,
+   34
+  ],
+  "proj": [
+   1.23,
+   1.17
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-01 07:04",
+  "result": null
+ },
+ "werder-bremen-vs-freiburg-20270122": {
+  "id": "werder-bremen-vs-freiburg-20270122",
+  "lg": "D1",
+  "home": "Werder Bremen",
+  "away": "Freiburg",
+  "utc": "2027-01-22T19:30:00Z",
+  "pct": [
+   36,
+   26,
+   38
+  ],
+  "proj": [
+   1.44,
+   1.47
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2027-01-01 07:04",
+  "result": null
  }
 }
