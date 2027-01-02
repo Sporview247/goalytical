@@ -10695,5 +10695,442 @@
   ],
   "logged": "2027-01-01 07:04",
   "result": null
+ },
+ "ipswich-vs-hull-20270123": {
+  "id": "ipswich-vs-hull-20270123",
+  "lg": "E0",
+  "home": "Ipswich",
+  "away": "Hull",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   21,
+   25,
+   54
+  ],
+  "proj": [
+   0.99,
+   1.75
+  ],
+  "base": [
+   0.422,
+   0.26,
+   0.318
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "fulham-vs-aston-villa-20270123": {
+  "id": "fulham-vs-aston-villa-20270123",
+  "lg": "E0",
+  "home": "Fulham",
+  "away": "Aston Villa",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   32,
+   26,
+   42
+  ],
+  "proj": [
+   1.29,
+   1.53
+  ],
+  "base": [
+   0.422,
+   0.26,
+   0.318
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "arsenal-vs-newcastle-20270123": {
+  "id": "arsenal-vs-newcastle-20270123",
+  "lg": "E0",
+  "home": "Arsenal",
+  "away": "Newcastle",
+  "utc": "2027-01-23T17:30:00Z",
+  "pct": [
+   61,
+   22,
+   17
+  ],
+  "proj": [
+   1.95,
+   0.91
+  ],
+  "base": [
+   0.422,
+   0.26,
+   0.318
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "brighton-vs-man-city-20270123": {
+  "id": "brighton-vs-man-city-20270123",
+  "lg": "E0",
+  "home": "Brighton",
+  "away": "Man City",
+  "utc": "2027-01-23T20:00:00Z",
+  "pct": [
+   35,
+   27,
+   38
+  ],
+  "proj": [
+   1.35,
+   1.41
+  ],
+  "base": [
+   0.422,
+   0.26,
+   0.318
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "qpr-vs-southampton-20270123": {
+  "id": "qpr-vs-southampton-20270123",
+  "lg": "E1",
+  "home": "QPR",
+  "away": "Southampton",
+  "utc": "2027-01-23T12:30:00Z",
+  "pct": [
+   33,
+   25,
+   42
+  ],
+  "proj": [
+   1.41,
+   1.63
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "birmingham-vs-lincoln-20270123": {
+  "id": "birmingham-vs-lincoln-20270123",
+  "lg": "E1",
+  "home": "Birmingham",
+  "away": "Lincoln",
+  "utc": "2027-01-23T12:30:00Z",
+  "pct": [
+   59,
+   24,
+   17
+  ],
+  "proj": [
+   1.78,
+   0.84
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "west-brom-vs-west-ham-20270123": {
+  "id": "west-brom-vs-west-ham-20270123",
+  "lg": "E1",
+  "home": "West Brom",
+  "away": "West Ham",
+  "utc": "2027-01-23T12:30:00Z",
+  "pct": [
+   31,
+   27,
+   42
+  ],
+  "proj": [
+   1.22,
+   1.44
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "wrexham-vs-sheffield-united-20270123": {
+  "id": "wrexham-vs-sheffield-united-20270123",
+  "lg": "E1",
+  "home": "Wrexham",
+  "away": "Sheffield United",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   39,
+   28,
+   33
+  ],
+  "proj": [
+   1.36,
+   1.23
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "bristol-city-vs-bolton-20270123": {
+  "id": "bristol-city-vs-bolton-20270123",
+  "lg": "E1",
+  "home": "Bristol City",
+  "away": "Bolton",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   39,
+   25,
+   36
+  ],
+  "proj": [
+   1.62,
+   1.56
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "derby-vs-millwall-20270123": {
+  "id": "derby-vs-millwall-20270123",
+  "lg": "E1",
+  "home": "Derby",
+  "away": "Millwall",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   36,
+   28,
+   36
+  ],
+  "proj": [
+   1.24,
+   1.24
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "portsmouth-vs-burnley-20270123": {
+  "id": "portsmouth-vs-burnley-20270123",
+  "lg": "E1",
+  "home": "Portsmouth",
+  "away": "Burnley",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   37,
+   28,
+   35
+  ],
+  "proj": [
+   1.33,
+   1.29
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "charlton-vs-middlesbrough-20270123": {
+  "id": "charlton-vs-middlesbrough-20270123",
+  "lg": "E1",
+  "home": "Charlton",
+  "away": "Middlesbrough",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   25,
+   29,
+   46
+  ],
+  "proj": [
+   0.95,
+   1.39
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "watford-vs-norwich-20270123": {
+  "id": "watford-vs-norwich-20270123",
+  "lg": "E1",
+  "home": "Watford",
+  "away": "Norwich",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   29,
+   25,
+   46
+  ],
+  "proj": [
+   1.25,
+   1.64
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "blackburn-vs-swansea-20270123": {
+  "id": "blackburn-vs-swansea-20270123",
+  "lg": "E1",
+  "home": "Blackburn",
+  "away": "Swansea",
+  "utc": "2027-01-23T15:00:00Z",
+  "pct": [
+   36,
+   29,
+   35
+  ],
+  "proj": [
+   1.23,
+   1.19
+  ],
+  "base": [
+   0.435,
+   0.269,
+   0.296
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "paderborn-vs-mainz-20270123": {
+  "id": "paderborn-vs-mainz-20270123",
+  "lg": "D1",
+  "home": "Paderborn",
+  "away": "Mainz",
+  "utc": "2027-01-23T14:30:00Z",
+  "pct": [
+   43,
+   25,
+   32
+  ],
+  "proj": [
+   1.64,
+   1.4
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "schalke-04-vs-augsburg-20270123": {
+  "id": "schalke-04-vs-augsburg-20270123",
+  "lg": "D1",
+  "home": "Schalke 04",
+  "away": "Augsburg",
+  "utc": "2027-01-23T14:30:00Z",
+  "pct": [
+   32,
+   27,
+   41
+  ],
+  "proj": [
+   1.2,
+   1.38
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "stuttgart-vs-bayern-munich-20270123": {
+  "id": "stuttgart-vs-bayern-munich-20270123",
+  "lg": "D1",
+  "home": "Stuttgart",
+  "away": "Bayern Munich",
+  "utc": "2027-01-23T14:30:00Z",
+  "pct": [
+   23,
+   20,
+   57
+  ],
+  "proj": [
+   1.49,
+   2.4
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "m-gladbach-vs-rb-leipzig-20270123": {
+  "id": "m-gladbach-vs-rb-leipzig-20270123",
+  "lg": "D1",
+  "home": "M'gladbach",
+  "away": "RB Leipzig",
+  "utc": "2027-01-23T14:30:00Z",
+  "pct": [
+   26,
+   22,
+   52
+  ],
+  "proj": [
+   1.45,
+   2.07
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
+ },
+ "hamburg-vs-dortmund-20270123": {
+  "id": "hamburg-vs-dortmund-20270123",
+  "lg": "D1",
+  "home": "Hamburg",
+  "away": "Dortmund",
+  "utc": "2027-01-23T17:30:00Z",
+  "pct": [
+   19,
+   24,
+   57
+  ],
+  "proj": [
+   0.93,
+   1.76
+  ],
+  "base": [
+   0.425,
+   0.251,
+   0.324
+  ],
+  "logged": "2027-01-02 06:36",
+  "result": null
  }
 }
